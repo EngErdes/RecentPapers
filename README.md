@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-29 | gaussian process | [無次元座標を用いたレーザー粉末床溶融結合法のプロセス評価におけるガウス過程回帰と応答曲面法の比較](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-gaussian-process-regression-versus-respo) |
 | 2026-11-29 | gaussian process | [二元固定効果を考慮したガウス過程確率的フロンティアモデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-gaussian-process-stochastic-frontiers-wi) |
 | 2026-11-29 | gaussian process | [倍精度の危険性：ガウス過程の最尤推定における隠れた制約としての計算精度](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-the-danger-of-double-precision-working-p) |
 | 2026-11-29 | gaussian process | [MIMOシステムにおけるRIS位相シフト設計のためのガウス過程支援型ベイズ集団最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-gaussian-process-assisted-bayesian-popul) |
