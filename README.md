@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-29 | differential privacy | [顔画像のためのセマンティック誘導型圧縮センシングと差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-semantic-guided-compressed-sensing-and-d) |
 | 2026-11-29 | differential privacy | [連合学習システムにおけるプライバシーとユーティリティのトレードオフを最適化する適応型ノイズ差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-adaptive-noise-differential-privacy-for) |
 | 2026-11-29 | differential privacy | [動的グラフに対するローカル差分プライバシープロトコルへのポイズニング攻撃](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-poisoning-attacks-to-local-differential) |
 | 2026-11-29 | differential privacy | [ノード安定なグラフ射影を用いたノード差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-node-differential-privacy-via-node-stabl) |
