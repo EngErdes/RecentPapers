@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-29 | gaussian process | [ジャンプを伴う欧州型デリバティブ価格評価のための制約付きガウス過程回帰](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-constrained-gaussian-process-regressions) |
 | 2026-11-29 | gaussian process | [ガウス過程エキスパート混合モデルのための安定的な適応型カーネル・スティック・ブレーキング・モデル (SA-GPKSBP)](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-sa-gpksbp-a-stable-adaptive-kernel-stick) |
 | 2026-11-29 | gaussian process | [無次元座標を用いたレーザー粉末床溶融結合法のプロセス評価におけるガウス過程回帰と応答曲面法の比較](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-gaussian-process-regression-versus-respo) |
 | 2026-11-29 | gaussian process | [二元固定効果を考慮したガウス過程確率的フロンティアモデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-gaussian-process-stochastic-frontiers-wi) |
