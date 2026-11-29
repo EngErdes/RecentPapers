@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-29 | gaussian process | [少数の高精度シミュレーションを用いたT字管液滴生成のためのガウス過程サロゲートモデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-a-gaussian-process-surrogate-for-t-junct) |
 | 2026-11-29 | gaussian process | [ガウス過程回帰に基づくプロファイル生成アルゴリズムを用いた複雑領域における傾斜機能材料（FGM）の最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-fgm-optimization-in-complex-domains-usin) |
 | 2026-11-29 | gaussian process | [ベイズ・ガウス過程回帰に基づく採掘跡（ゴーアフ）エリアのガス爆発と放圧のリスク評価手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-a-risk-assessment-method-for-gas-explosi) |
 | 2026-11-29 | Open-Vocabulary Object ... | [変化する環境における立ち入り制限区域の自動検出](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-automated-detection-of-restricted-access) |
