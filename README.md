@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-29 | differential privacy | [ノード安定なグラフ射影を用いたノード差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-node-differential-privacy-via-node-stabl) |
 | 2026-11-29 | differential privacy | [信頼性の高い分散学習のための群知能を用いた二層差分プライバシーフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-a-swarm-intelligent-dual-layer-different) |
 | 2026-11-29 | gaussian process | [ジャンプを伴う欧州型デリバティブ価格評価のための制約付きガウス過程回帰](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-constrained-gaussian-process-regressions) |
 | 2026-11-29 | gaussian process | [ガウス過程エキスパート混合モデルのための安定的な適応型カーネル・スティック・ブレーキング・モデル (SA-GPKSBP)](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-sa-gpksbp-a-stable-adaptive-kernel-stick) |
