@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-29 | Open-Vocabulary Object ... | [変化する環境における立ち入り制限区域の自動検出](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-automated-detection-of-restricted-access) |
 | 2026-11-29 | Open-Vocabulary Object ... | [CGVD：キャプション誘導型分類と変分クエリマッピングによるオープンボキャブラリー物体検出](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-cgvd-caption-guided-classification-and-v) |
 | 2026-11-29 | kalman filter  "anomaly ... | [電気自動車の内部故障に対する異常検知システム](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-anomaly-detection-system-for-internal-fa) |
 | 2026-11-29 | Markov random"  ﬁelds | [自律的な環境探索のためのマイクロ水中ロボットシステムの設計、力学、および制御](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-design-dynamics-and-control-of-micro-und) |
