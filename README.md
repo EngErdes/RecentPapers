@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | manifold learning | [大学の科学技術成果転換の有効性を評価する処方的時空間グラフアンサンブル（P-STGE）](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-p-stge-prescriptive-spatiotemporal-graph) |
 | 2026-11-30 | manifold learning | [複雑な3次元都市環境におけるオンライン正則性学習に基づくドローンの多目的配送最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-online-regularity-learning-based-multi-o) |
 | 2026-11-29 | differential privacy | [適応的摂動とコミュニティ認識再構築によるローカル差分プライバシーグラフ公開](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-local-differential-privacy-graph-publish) |
 | 2026-11-29 | differential privacy | [顔画像のためのセマンティック誘導型圧縮センシングと差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261129-semantic-guided-compressed-sensing-and-d) |
