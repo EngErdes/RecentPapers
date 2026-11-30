@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | rcpsp | [RCPSP-ASベンチマークASLIB0に対する証明済みの最適解：コード、結果、および検証済みスケジュール](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-proven-optimal-solutions-for-the-rcpsp-a) |
 | 2026-11-30 | distributed deep learning ... | [paraDL：分散深層学習のためのハイブリッド並列戦略の統合と評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-lcf-bq-di17-11620059-this-project-has-re) |
 | 2026-11-30 | manifold learning | [ランダム射影としてのチューニングカーブ](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-tuning-curves-as-random-projections) |
 | 2026-11-30 | manifold learning | [大学の科学技術成果転換の有効性を評価する処方的時空間グラフアンサンブル（P-STGE）](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-p-stge-prescriptive-spatiotemporal-graph) |
