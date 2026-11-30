@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | gaussian process | [動的システムにおけるパラメータ推定と不確実性定量化のためのモデル埋め込み型ガウス過程回帰](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-model-embedded-gaussian-process-regressi) |
 | 2026-11-30 | gaussian process | [ガウス過程モデルを用いたマルチロータ騒音の実験計測に基づく時間領域予測](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-time-domain-prediction-of-experimentally) |
 | 2026-11-30 | gaussian process | [推論としての制御に向けた挙動上のガウス過程事前分布](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-gaussian-process-priors-on-behaviors-for) |
 | 2026-11-30 | Open-Vocabulary Object ... | [YOLOやFaster R-CNNからオープン・ボキャブラリー・エージェントへ：物体検出とその応用に関するサーベイ](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-from-yolo-and-faster-r-cnn-to-open-vocab) |
