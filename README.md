@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | gaussian process | [フロー反応系におけるスケーラブルな不斉光触媒反応に向けた共役キラルカーボン量子のデータセット](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-dataset-for-conjugate-chiral-carbon-dots) |
 | 2026-11-30 | gaussian process | [周期的な強度を持つ非斉次ポアソン過程の解析への一アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-one-approach-to-analysis-of-non-homogene) |
 | 2026-11-30 | gaussian process | [低ランクガウス過程のための量子手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-quantum-methods-for-reduced-rank-gaussia) |
 | 2026-11-30 | gaussian process | [高速化されたRPCholeskyとHMCによる大規模な完全ベイズ・ガウス過程分類](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-scalable-fully-bayesian-gaussian-process) |
