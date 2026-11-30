@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | Open-Vocabulary Object ... | [YOLOやFaster R-CNNからオープン・ボキャブラリー・エージェントへ：物体検出とその応用に関するサーベイ](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-from-yolo-and-faster-r-cnn-to-open-vocab) |
 | 2026-11-30 | sparse coding | [圧縮センシング、表現学習、および分散ソース符号化のための解釈可能なトランスフォーマーネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-interpretable-transformer-networks-for-c) |
 | 2026-11-30 | rcpsp | [RCPSP-ASベンチマークASLIB0に対する証明済みの最適解：コード、結果、および検証済みスケジュール](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-proven-optimal-solutions-for-the-rcpsp-a) |
 | 2026-11-30 | distributed deep learning ... | [paraDL：分散深層学習のためのハイブリッド並列戦略の統合と評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-lcf-bq-di17-11620059-this-project-has-re) |
