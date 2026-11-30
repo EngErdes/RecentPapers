@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | kalman filter  "anomaly ... | [CubeSatの姿勢決定におけるフォールトトレランス（障害耐性）](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-fault-tolerance-in-cubesat-attitude-dete) |
 | 2026-11-30 | kalman filter  "anomaly ... | [マルチモーダル融合と時空間連続性解析に基づく織口開口鮮明度の視覚モニタリングシステム](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-visual-monitoring-system-for-shed-openin) |
 | 2026-11-30 | gaussian process | [鋼・PEハイブリッド繊維補強ジオポリマー複合材料における摩耗損傷の進展と補強メカニズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-abrasion-damage-evolution-and-reinforcem) |
 | 2026-11-30 | gaussian process | [天体光度曲線モデリングに向けた多出力ガウス過程の較正に関する研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-guided-research-calibration-of-multi-out) |
