@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-11-30 | gaussian process | [鋼・PEハイブリッド繊維補強ジオポリマー複合材料における摩耗損傷の進展と補強メカニズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-abrasion-damage-evolution-and-reinforcem) |
 | 2026-11-30 | gaussian process | [天体光度曲線モデリングに向けた多出力ガウス過程の較正に関する研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-guided-research-calibration-of-multi-out) |
 | 2026-11-30 | gaussian process | [厚肉アルミニウムの一段階複動式摩擦攪拌接合における熱機械的メカニズムのメタ解析と機械学習による性能分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-thermomechanical-mechanisms-meta-analysi) |
 | 2026-11-30 | gaussian process | [フロー反応系におけるスケーラブルな不斉光触媒反応に向けた共役キラルカーボン量子のデータセット](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-dataset-for-conjugate-chiral-carbon-dots) |
