@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-01 | ALS | [ALSの経過における代謝の変化：連続体としての理解](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-metabolism-across-the-als-continuum) |
 | 2026-12-01 | ALS | [夜間の人工光曝露と筋萎縮性側索硬化症（ALS）発症リスク：北イタリアにおける住民対象の症例対照研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-pv56-01-exposure-to-artificial-light-at) |
 | 2026-12-01 | ALS | [ALS自然歴コンソーシアムにおけるエダラボン治療を受けたALS患者の生存利益と治療パターン](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-survival-benefit-and-treatment-patterns) |
 | 2026-12-01 | Markov random"  ﬁelds | [量子情報射影を用いた密度演算子潜在変数モデルの学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-learning-density-operator-latent-variabl) |
