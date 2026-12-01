@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-01 | ALS | [6.5 ポリクローナル、オリゴクローナル、およびモノクローナル抗体](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-6-5-poly-oligo-und-monoklonale) |
 | 2026-12-01 | ALS | [職場における月経随伴症状：欠勤にとどまらない影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-menstruationsbedingte-beschwerden-im-arb) |
 | 2026-12-01 | ALS | [戦略的要素としてのストレージ：産業界における重要性](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-speicher-als-strategischer-faktor) |
 | 2026-12-01 | ALS | [プラットフォーム化される英語教育エコシステム：ELT専門職への影響を読み解く](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-the-platformized-english-language-teachi) |
