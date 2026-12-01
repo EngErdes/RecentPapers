@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-01 | ALS | [Streptococcus agalactiae（B群連鎖球菌）の微生物学的特性](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-streptococcus-19-1-2-agalactiae-b-strept) |
 | 2026-12-01 | ALS | [FUS遺伝子変異を伴う筋萎縮性側索硬化症（ALS）と抗ニューロファシン186抗体陽性の共存：診断上の落とし穴についての症例報告](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-case-report-fus-associated-amyotrophic-l) |
 | 2026-12-01 | ALS | [進行した筋萎縮性側索硬化症（ALS）における人工呼吸器と治療制限に関する倫理的推論：医学生の試験回答の質的調査](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-ethical-reasoning-about-ventilation-and) |
 | 2026-12-01 | ALS | [ALSの経過における代謝の変化：連続体としての理解](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-metabolism-across-the-als-continuum) |
