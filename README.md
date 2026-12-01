@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-01 | Markov random"  ﬁelds | [量子情報射影を用いた密度演算子潜在変数モデルの学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-learning-density-operator-latent-variabl) |
 | 2026-11-30 | Markov random"  ﬁelds | [混合モデルとガウスマルコフ確率場を用いた時空間推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-spatio-temporal-estimation-for-mixture-m) |
 | 2026-11-30 | kalman filter  "anomaly ... | [CubeSatの姿勢決定におけるフォールトトレランス（障害耐性）](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-fault-tolerance-in-cubesat-attitude-dete) |
 | 2026-11-30 | kalman filter  "anomaly ... | [マルチモーダル融合と時空間連続性解析に基づく織口開口鮮明度の視覚モニタリングシステム](https://github.com/EngErdes/RecentPapers/tree/paper/20261130-visual-monitoring-system-for-shed-openin) |
