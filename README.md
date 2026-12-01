@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-01 | one shot | [多基準意思決定モデルの長年にわたるアップグレード可能性](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-upgradability-of-the-multi-criteria-deci) |
 | 2026-12-01 | one shot | [いつ考え、何を覚えるか：手続き型メモリを用いた主導権混在型階層的ロボット制御](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-when-to-think-what-to-remember-mixed-ini) |
 | 2026-12-01 | one shot | [動的なクライアント参加をサポートする効率的で検証可能なワンショット秘密集計](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-efficient-and-verifiable-one-shot-secure) |
 | 2026-12-01 | one shot | [性能等価劣化と構造損傷蓄積を考慮したワンショット電子システムの信頼性解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-reliability-analysis-of-one-shot-electro) |
