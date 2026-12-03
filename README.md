@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | anomaly detection | [HE-TGT: 産業用サイバーフィジカルシステムにおける異常検知と参照ノード・ランキングのための履歴強化型タイプ・グラフ・トランスフォーマー](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-he-tgt-a-history-enhanced-type-graph-tra) |
 | 2026-12-04 | anomaly detection | [大気質の異常検知、因果発見、および非線形予測のための包括的なディープラーニング・フレームワーク：ルーマニア・クライオヴァにおけるケーススタディ](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-a-comprehensive-deep-learning-framework) |
 | 2026-12-04 | anomaly detection | [GraSTAD：グラフ誘導型サンプリングと統計的補正を用いた時系列異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-grastad-time-series-anomaly-detection-wi) |
 | 2026-12-04 | ベイジアンネットワーク | [レジーム認識型 RS-DBN による半導体ウェーハ製造の確率的スケジューリングフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-rs-dbn) |
