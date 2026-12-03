@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | manifold learning | [シグネチャ保持SMOTE：広域構造の維持による超不均衡・高次元データのためのオーバーサンプリング手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-signature-preserving-smote-a-high-dimens) |
 | 2026-12-04 | manifold learning | [反事実的因果デバイアスと双曲的階層関係モデリングを統合した充電ポールの故障識別手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-charging-pile-fault-identification-metho) |
 | 2026-12-04 | manifold learning | [モジュール建物の力学的挙動モデルに基づいた高層PPVCの構造設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-high-rise-ppvc-structural-design-based-o) |
 | 2026-12-04 | manifold learning | [知識蒸留を用いたトラス・ストリング構造の低次元多様体学習と全視野応答再構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-low-dimensional-manifold-learning-and-fu) |
