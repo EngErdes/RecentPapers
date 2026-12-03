@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | manifold learning | [知識蒸留を用いたトラス・ストリング構造の低次元多様体学習と全視野応答再構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-low-dimensional-manifold-learning-and-fu) |
 | 2026-12-03 | one shot | [多基準ワンショットチャネルプルーニングによる効率的な学習済み画像圧縮に向けて](https://github.com/EngErdes/RecentPapers/tree/paper/20261203-towards-efficient-learned-image-compress) |
 | 2026-12-01 | one shot | [ベトナム食品ラベルからの構造化情報抽出における視覚言語モデルのベンチマーク評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-benchmarking-vision-language-models-for) |
 | 2026-12-01 | one shot | [概念データベースモデリングにおける大規模言語モデルの限界に関する考察](https://github.com/EngErdes/RecentPapers/tree/paper/20261201-on-the-limitations-of-large-language-mod) |
