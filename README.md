@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | ベイジアンネットワーク | [レジーム認識型 RS-DBN による半導体ウェーハ製造の確率的スケジューリングフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-rs-dbn) |
 | 2026-12-04 | rcpsp | [リーン思考に基づくアクティビティの短縮と中断を考慮したマルチモード資源制約付きプロジェクトスケジューリング問題：実例研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-towards-a-lean-oriented-multi-mode-resou) |
 | 2026-12-04 | rcpsp | [リソース制約付きプロジェクトスケジューリング問題のためのオンライン教師あり学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-online-supervised-learning-framework-for) |
 | 2026-12-04 | kalman filter  "anomaly ... | [AIによる車載用バッテリー技術の進化：ギャップ分析、システムアーキテクチャ、および公開データによる評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-ai-driven-advancement-of-automotive-batt) |
