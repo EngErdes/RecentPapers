@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | reinforcement | [隔離された建設現場マイクログリッドにおける水素と電気自動車のハイブリッド蓄電システムの協調運用のためのリスク制約付き強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-risk-constrained-reinforcement-learning) |
 | 2026-12-04 | reinforcement | [マルチヘッドアテンションと改良型衝突リスク評価を用いた深層強化学習による船舶衝突回避手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-a-method-for-ship-collision-avoidance-ba) |
 | 2026-12-04 | reinforcement | [言語から動作へ：連続的なロボット制御のための強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-from-language-to-motion-reinforcement-le) |
 | 2026-12-04 | reinforcement | [深層強化学習を用いたハイブリッド商用車の変速段制御とエネルギー管理の協調最適化戦略](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-deep-reinforcement-learning-optimized-en) |
