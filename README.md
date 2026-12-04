@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | Markov random"  ﬁelds | [スペクトル法を用いた散乱および放射計算](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-scattering-and-radiation-computationwith) |
 | 2026-12-04 | reinforcement | [ProCAP：長期スパンのエージェント型強化学習における報酬割当ての分解](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-procap-decomposing-credit-assignment-for) |
 | 2026-12-04 | reinforcement | [VLAの強化学習に必要な更新はわずか1層のみで十分である](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-reinforcement-learning-for-vlas-requires) |
 | 2026-12-04 | reinforcement | [軽量繊維補強を用いた乾式キャスト超高性能コンクリート（UHPC）製屋根瓦の静的および氷・雹衝突性能](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-static-and-ice-hail-impact-performance-o) |
