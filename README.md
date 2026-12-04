@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | reinforcement | [言語から動作へ：連続的なロボット制御のための強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-from-language-to-motion-reinforcement-le) |
 | 2026-12-04 | reinforcement | [深層強化学習を用いたハイブリッド商用車の変速段制御とエネルギー管理の協調最適化戦略](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-deep-reinforcement-learning-optimized-en) |
 | 2026-12-04 | reinforcement | [大規模言語モデルと強化学習を統合した階層的制御フレームワークによる脱炭素化HVAC運用](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-hierarchical-control-framework-integrati) |
 | 2026-12-04 | reinforcement | [回復力を抑制する深層強化学習ベースの相互依存ハイパーネットワーク解体手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-deep-reinforcement-learning-based-interd) |
