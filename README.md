@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | anomaly detection | [人間とAIの協調による熱異常検知：適応型赤外線診断のためのアクティブ学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-human-ai-collaborative-thermal-anomaly-d) |
 | 2026-12-04 | anomaly detection | [ヘルスケアにおけるリアルタイムRFIDモニタリングとインテリジェントな異常検知のためのEdge-AI搭載ハイブリッドモデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-edge-ai-empowered-hybrid-model-for-real) |
 | 2026-12-04 | anomaly detection | [堅牢な産業用異常検知のための複数境界学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-multiple-boundaries-learning-for-robust) |
 | 2026-12-04 | anomaly detection | [ブロイラー鶏舎における環境予測と異常検知のための説明可能なIoT-AIフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-an-explainable-iot-ai-framework-for-envi) |
