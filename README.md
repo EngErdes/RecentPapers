@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-04 | reinforcement | [回復力を抑制する深層強化学習ベースの相互依存ハイパーネットワーク解体手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-deep-reinforcement-learning-based-interd) |
 | 2026-12-04 | anomaly detection | [Reg4AD：マルチカテゴリ3D異常検知のための位置合わせの不一致を解釈する学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-reg4ad-learning-to-interpret-registratio) |
 | 2026-12-04 | anomaly detection | [BoreME：航空機エンジンのボアスコープ検査に向けた、クエリ条件付き多段階正常エビデンスによる教師なし異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-boreme-query-conditioned-multilevel-norm) |
 | 2026-12-04 | anomaly detection | [ネットワーク異常検知のための回路構成分析とNISQ対応評価による信頼性の高い変分量子回路分類器](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-reliable-variational-quantum-circuit-cla) |
