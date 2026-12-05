@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-05 | distributed deep learning ... | [Sparkとカタグロトビ最適化を融合した深層畳み込みニューラルネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261205-a-deep-convolutional-neural-network-algo) |
 | 2026-12-04 | one shot | [疎性と離散性の統一：離散最適化による量子化済みLLMのワンショット・プルーニング](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-unifying-sparsity-and-discreteness-one-s) |
 | 2026-12-04 | one shot | [SEGUE：視覚信号のみをガイドとするワンショット動画遷移エフェクト生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-segue-visual-signal-as-exclusive-guidanc) |
 | 2026-12-04 | Markov random"  ﬁelds | [スペクトル法を用いた散乱および放射計算](https://github.com/EngErdes/RecentPapers/tree/paper/20261204-scattering-and-radiation-computationwith) |
