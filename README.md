@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-06 | sparse coding | [深層辞書学習のための高速反復収縮閾値アルゴリズム（FISTA）の展開](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-fast-iterative-shrinkage-thresholding-al) |
 | 2026-12-06 | gaussian process | [ベイズ表現定理とその特徴付け](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-the-bayesian-representer-theorem-and-its) |
 | 2026-12-06 | gaussian process | [物理情報ガウス過程を用いたチャープ流動測定からの線形粘弾性メモリの直接推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-direct-inference-of-linear-viscoelastic) |
 | 2026-12-06 | gaussian process | [時系列ガウス過程とOD流動構造を用いた震災後の移動再構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-reconstructing-post-earthquake-mobility) |
