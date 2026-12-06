@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-06 | gaussian process | [物理情報ガウス過程を用いたチャープ流動測定からの線形粘弾性メモリの直接推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-direct-inference-of-linear-viscoelastic) |
 | 2026-12-06 | gaussian process | [時系列ガウス過程とOD流動構造を用いた震災後の移動再構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-reconstructing-post-earthquake-mobility) |
 | 2026-12-06 | gaussian process | [PhysMap: インタラクティブなシーンにおける物理パラメータのオンラインGaussian Splattingマッピング](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-physmap-online-gaussian-splatting-mappin) |
 | 2026-12-06 | gaussian process | [物理学の知見を取り入れたガウス過程転移学習によるデジタルRF送受信モジュールの高速評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-accelerated-characterization-of-digital) |
