@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-06 | affective computing | [ゲストエディトリアル：ACII 2023 優秀論文選](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-guest-editorial-best-of-acii-2023) |
 | 2026-12-06 | affective computing | [AIAC：感性コンピューティングを取り入れた新しい人工知能修士課程](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-aiac-a-novel-master-s-programme-in-artif) |
 | 2026-12-06 | affective computing | [道徳の鏡としての感情AI：共感力を育むための学校・家庭連携キャラクターエコシステムと感性コンピューティングの統合](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-emotion-ai-as-a-moral-mirror-integrating) |
 | 2026-12-06 | affective computing | [AIにケアは可能か？メンタルヘルスの未来に向けた情動的LLM](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-guest-editorial-can-ai-care-affective-ll) |
