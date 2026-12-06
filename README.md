@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-06 | Markov random"  ﬁelds | [メトリックグラフ上における固有ガウス場と厳密なノンパラメトリック回帰](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-intrinsic-gaussian-fields-and-exact-nonp) |
 | 2026-12-06 | kalman filter  "anomaly ... | [ラプラシアン・フロベニウス・ノルム時系列に基づく動的ネットワークの構造変化検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-structural-change-detection-in-dynamic-n) |
 | 2026-12-06 | kalman filter  "anomaly ... | [複雑なプロセスに対する動的潜在変数法を用いた異常検知と故障診断](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-anomaly-detection-and-fault-diagnosis-ba) |
 | 2026-12-05 | distributed deep learning ... | [Sparkとカタグロトビ最適化を融合した深層畳み込みニューラルネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261205-a-deep-convolutional-neural-network-algo) |
