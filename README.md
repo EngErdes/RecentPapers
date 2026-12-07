@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-07 | multi agent | [マルチエージェントLLMシステムにおけるオーケストレーション層のプロンプトインジェクション防御：配置、言語的検出限界、および測定の信頼性](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-orchestration-level-prompt-injection-def) |
 | 2026-12-07 | multi agent | [異種専門家コミュニティによる複雑製品の設計FMEAにおけるマルチエージェント強化学習を用いたリスク優先順位付け](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-multi-agent-reinforcement-learning-for-r) |
 | 2026-12-07 | multi agent | [HKIPP-Agent：異種知識のデカップリングによる適応型機械加工プロセス計画のためのLLMベース・マルチエージェント・フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-hkipp-agent-an-llm-based-multi-agent-fra) |
 | 2026-12-07 | Markov random"  ﬁelds | [マルチスケール学習はサンプル複雑性を低減できる](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-multiscale-learning-can-reduce-sample-co) |
