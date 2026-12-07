@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-07 | kalman filter  "anomaly ... | [スマートグリッドネットワークにおけるサイバーセキュリティの課題：脅威、脆弱性、検知技術、および将来の研究方向に関する包括的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-cybersecurity-challenges-in-smart-grid-n) |
 | 2026-12-07 | multi agent | [ReMAS：マルチエージェントシステムにおけるシナリオ横断的な再利用可能ワークフロー設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-remas-cross-scenario-reusable-workflow-d) |
 | 2026-12-07 | multi agent | [DISSENT：証拠に基づく適応制御によりマルチエージェント討論における偽の合意を打破する](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-dissent-breaking-false-consensus-in-mult) |
 | 2026-12-07 | multi agent | [AutoToxReporter: 多角的な化学物質毒性エビデンスの統合と報告書生成のためのマルチエージェントシステム](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-autotoxreporter-a-multi-agent-system-for) |
