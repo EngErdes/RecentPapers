@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-07 | multi agent | [HKIPP-Agent：異種知識のデカップリングによる適応型機械加工プロセス計画のためのLLMベース・マルチエージェント・フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-hkipp-agent-an-llm-based-multi-agent-fra) |
 | 2026-12-07 | Markov random"  ﬁelds | [マルチスケール学習はサンプル複雑性を低減できる](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-multiscale-learning-can-reduce-sample-co) |
 | 2026-12-07 | Markov random"  ﬁelds | [拡張ボーズ・ハバード格子における強度制約付きマルコフ確率場最大後方推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-intensity-constrained-markov-random-fiel) |
 | 2026-12-06 | affective computing | [ゲストエディトリアル：ACII 2023 優秀論文選](https://github.com/EngErdes/RecentPapers/tree/paper/20261206-guest-editorial-best-of-acii-2023) |
