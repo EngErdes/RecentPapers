@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-07 | multi agent | [非同期マルチエージェント深層強化学習を用いた計算オフローディング](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-asynchronous-multi-agent-deep-reinforcem) |
 | 2026-12-07 | multi agent | [フレキシブルジョブショップのレイアウト最適化に向けた階層型マルチエージェント強化学習アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-a-hierarchical-multi-agent-reinforcement) |
 | 2026-12-07 | multi agent | [マルチエージェントLLMシステムにおけるオーケストレーション層のプロンプトインジェクション防御：配置、言語的検出限界、および測定の信頼性](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-orchestration-level-prompt-injection-def) |
 | 2026-12-07 | multi agent | [異種専門家コミュニティによる複雑製品の設計FMEAにおけるマルチエージェント強化学習を用いたリスク優先順位付け](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-multi-agent-reinforcement-learning-for-r) |
