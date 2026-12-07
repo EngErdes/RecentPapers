@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-07 | anomaly detection | [CrossXAD：変数間の異質性と反事実的説明を用いた説明可能な時系列異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-crossxad-explainable-time-series-anomaly) |
 | 2026-12-07 | anomaly detection | [工業分野の異常検知におけるデータ利用プロトコル：比較境界と導入要件に関する批判的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-data-usage-protocols-in-industrial-anoma) |
 | 2026-12-07 | kalman filter  "anomaly ... | [測定外れ値下における移動ホライゾン推定：手法、理論、および応用に関する批判的サーベイ](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-moving-horizon-estimation-under-measurem) |
 | 2026-12-07 | kalman filter  "anomaly ... | [自動運転におけるLiDARを用いたマルチフレーム・クラス認識型異常行動検知フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-a-multi-frame-lidar-based-class-aware-fr) |
