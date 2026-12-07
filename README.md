@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-07 | multi agent | [ESTA-Mem：高解像度な視覚的推論に向けた、複数エージェントの推論軌跡を監査可能なメモリへと集約する手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-esta-mem-compiling-multi-agent-trajector) |
 | 2026-12-07 | multi agent | [ターボシャフト主導ハイブリッド電動航空機のための決定論的多エージェント交渉と根拠制約付き言語モデルによるエネルギー保証契約](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-evidence-constrained-language-model-ener) |
 | 2026-12-07 | multi agent | [非同期マルチエージェント深層強化学習を用いた計算オフローディング](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-asynchronous-multi-agent-deep-reinforcem) |
 | 2026-12-07 | multi agent | [フレキシブルジョブショップのレイアウト最適化に向けた階層型マルチエージェント強化学習アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-a-hierarchical-multi-agent-reinforcement) |
