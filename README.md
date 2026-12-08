@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-08 | Semi supervise | [グラフベースの半教師あり学習を用いた系統連系太陽光発電システムにおける故障クラスタリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-fault-clustering-in-grid-connected-pv-sy) |
 | 2026-12-08 | Semi supervise | [ペアワイズ・コーシー損失を用いた半教師あり分散学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-semi-supervised-distributed-learning-wit) |
 | 2026-12-08 | Semi supervise | [確信度誘導型擬似ラベルを用いた半教師あり適応型連合学習による糖尿病網膜症の計算分類](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-cregularization-for-computational-diabet) |
 | 2026-12-08 | Semi supervise | [MVDA-DETR: 少数ショット準教師ありリモートセンシング領域適応型物体検出のための適応型プロービングを用いた複数VLMアンサンブル](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-mvda-detr-multi-vlm-ensemble-with-adapti) |
