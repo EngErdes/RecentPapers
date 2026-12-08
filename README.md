@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-08 | differential privacy | [連合グラフ学習に基づくモバイルユーザー向けのパーソナライズされたプライバシー配慮型クロスドメイン複雑クエリ応答](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-personalized-privacy-aware-cross-domain) |
 | 2026-12-08 | differential privacy | [プライバシー保護データベース：データ暗号化、アクセス制御、およびGDPRコンプライアンスに関する包括的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-privacy-preserving-databases-a-comprehen) |
 | 2026-12-08 | differential privacy | [否認可能性を備えたプライバシー保護型検索拡張生成 (PD-RAG)](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-privacy-preserving-retrieval-augmented-g) |
 | 2026-12-08 | differential privacy | [ビッグデータ・アプリケーションに向けた連合学習ベースのプライバシー保護セキュリティ・フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-federated-learning-based-privacy-preserv) |
