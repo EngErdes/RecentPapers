@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-08 | Semi supervise | [PADO-Net: リモートセンシング画像の半教師あり変化検出のための事前情報支援型詳細最適化ネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-pado-net-prior-information-assisted-deta) |
 | 2026-12-08 | Semi supervise | [低次元多様体構造を用いた効率的な半教師ありフレシェ回帰](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-efficient-semi-supervised-fr-chet-regres) |
 | 2026-12-08 | Semi supervise | [パンタグラフ・架線系の欠陥検出における注釈不足の解消：動的疑似ラベルに導かれた統合型半教師あり学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-addressing-annotation-scarcity-in-pantog) |
 | 2026-12-08 | Markov random"  ﬁelds | [1細胞および空間トランスクリプトームデータのベイズ統合モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-a-bayesian-integrative-model-of-single-c) |
