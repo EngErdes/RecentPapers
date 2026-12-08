@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-08 | differential privacy | [ヘルスケア分野における差分プライバシー：手法、応用、および今後の課題に関する調査](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-differential-privacy-in-healthcare-a-sur) |
 | 2026-12-08 | quadratic assignment problem | [敵対的環境における貨物輸送のための最適なドローン艦隊構成](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-an-optimal-drone-fleet-mix-for-transport) |
 | 2026-12-07 | anomaly detection | [Pseudo Is Real: 未ラベルノードから信頼できる擬似異常を採掘する半教師ありグラフ異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-pseudo-is-real-mining-reliable-pseudo-an) |
 | 2026-12-07 | anomaly detection | [クロスドメイン・ゼロショット異常検知のための整合性あるマルチレベル表現キャリブレーション](https://github.com/EngErdes/RecentPapers/tree/paper/20261207-cmrc-consistent-multi-level-representati) |
