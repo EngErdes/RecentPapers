@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-08 | differential privacy | [ビッグデータ・アプリケーションに向けた連合学習ベースのプライバシー保護セキュリティ・フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-federated-learning-based-privacy-preserv) |
 | 2026-12-08 | differential privacy | [安全なデータ処理を備えたプライバシー保護型金融分析プラットフォーム](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-privacy-preserving-financial-analytics-p) |
 | 2026-12-08 | differential privacy | [多変数ランダム化回答を用いた連合学習におけるプライバシー保護型ラベル分布収集](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-privacy-preserving-label-distribution-co) |
 | 2026-12-08 | differential privacy | [量子・古典ハイブリッドアーキテクチャにおけるデータプライバシー保護の主要技術に関する調査](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-a-survey-on-key-technologies-for-data-pr) |
