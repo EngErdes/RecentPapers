@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-08 | Semi supervise | [パンタグラフ・架線系の欠陥検出における注釈不足の解消：動的疑似ラベルに導かれた統合型半教師あり学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-addressing-annotation-scarcity-in-pantog) |
 | 2026-12-08 | Markov random"  ﬁelds | [1細胞および空間トランスクリプトームデータのベイズ統合モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-a-bayesian-integrative-model-of-single-c) |
 | 2026-12-08 | differential privacy | [連合グラフ学習に基づくモバイルユーザー向けのパーソナライズされたプライバシー配慮型クロスドメイン複雑クエリ応答](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-personalized-privacy-aware-cross-domain) |
 | 2026-12-08 | differential privacy | [プライバシー保護データベース：データ暗号化、アクセス制御、およびGDPRコンプライアンスに関する包括的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-privacy-preserving-databases-a-comprehen) |
