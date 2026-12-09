@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-09 | MCMC | [ブラックボックスの溝を埋める：アクチュアリー機械学習のための信頼・公平・健全（CFS-AI）モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-the-bridging-the-black-box-gap-the-credi) |
 | 2026-12-09 | MCMC | [非等温加熱処理における東部カキ（Crassostrea virginica）の中腸腺内ノロウイルスの不活化速度モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-kinetic-modeling-of-norovirus-inactivati) |
 | 2026-12-09 | MCMC | [インドネシアの食料安全保障におけるCAR構造化マルチレベル順序ロジスティック回帰のベイズパラメータ推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-bayesian-parameter-estimation-for-car-st) |
 | 2026-12-09 | MCMC | [確率的学習における近似による情報損失：確率的エネルギーベースニューラルネットワークからベイズフィルタリングまで](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-information-loss-under-approximation-in) |
