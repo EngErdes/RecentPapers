@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-09 | MCMC | [複雑な尤度関数を持つ統計モデルにおけるMCMC法を用いたベイズ推定の検討](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-scientific-african) |
 | 2026-12-09 | MCMC | [サイバーグルーミングに対する電子システム事業者およびライセンス・アプリケーション・サービス・プロバイダーの法的責任：インドネシアとマレーシアの比較研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-tanggung-jawab-hukum-penyelenggara-siste) |
 | 2026-12-09 | MCMC | [被圧帯水層の揚水試験における遅延ダルシーパラメータのベイズ的地域化](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-bayesian-regionalization-of-lagging-darc) |
 | 2026-12-09 | MCMC | [ブラックボックスの溝を埋める：アクチュアリー機械学習のための信頼・公平・健全（CFS-AI）モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-the-bridging-the-black-box-gap-the-credi) |
