@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-09 | manifold learning | [シフト付き固有直交分解を用いた非線形モデル次数低減と最適制御](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-nonlinear-model-order-reduction-and-opti) |
 | 2026-12-09 | manifold learning | [大規模多峰性多目的最適化のための協調予測と3因子デカップリングに基づく進化計算アルゴリズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-collaborative-prediction-and-tri-factor) |
 | 2026-12-09 | manifold learning | [マニフォールド学習型信託ルールベースに基づくSDNの解釈可能な故障診断手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-an-interpretable-fault-diagnosis-method) |
 | 2026-12-09 | Semi supervise | [ChemDataExtractorを用いて科学文献から自動生成された圧電材料データセット](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-a-piezoelectric-materials-dataset-auto-g) |
