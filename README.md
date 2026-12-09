@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-09 | Semi supervise | [音響データ拡張に関する体系的サーベイ](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-a-systematic-survey-for-audio-data-augme) |
 | 2026-12-08 | Semi supervise | [マハラノビス距離に基づく疑似ラベルを用いた畳み込みセットリンマシンによる効率的なGNSSジャミング分類](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-mahalanobis-guided-pseudo-labeling-for-l) |
 | 2026-12-08 | Semi supervise | [グラフベースの半教師あり学習を用いた系統連系太陽光発電システムにおける故障クラスタリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-fault-clustering-in-grid-connected-pv-sy) |
 | 2026-12-08 | Semi supervise | [ペアワイズ・コーシー損失を用いた半教師あり分散学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261208-semi-supervised-distributed-learning-wit) |
