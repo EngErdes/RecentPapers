@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | reinforcement | [高自由度アンテナ最適化のための適応型ガウス場強化学習手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-an-adaptive-gaussian-field-reinforcement) |
 | 2026-12-10 | reinforcement | [FGRNet：単一画像からの雨除去に向けた周波数強化およびゲート付きフィードフォワードネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-fgrnet-frequency-reinforcement-and-gated) |
 | 2026-12-10 | reinforcement | [自律航行船の包囲制御のための階層型量子強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-hierarchical-quantum-reinforcement-learn) |
 | 2026-12-10 | reinforcement | [マルチエージェントシステムのための強化学習に基づくイベントトリガー型最適制御](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-reinforcement-learning-based-event-trigg) |
