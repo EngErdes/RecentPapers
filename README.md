@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | one shot | [多言語の二値感情分類におけるLLM生成データ拡張の条件付き有用性](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-conditional-utility-of-llm-generated-dat) |
 | 2026-12-10 | one shot | [UniResAvatar: 品質と計算コストを調整可能な1枚の画像から作るアニメーション対応3Dアバター](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-uniresavatar-multi-level-one-shot-animat) |
 | 2026-12-09 | MCMC | [フラクタル宇宙論における後期の加速膨張：力学的および安定性解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-late-time-acceleration-in-fractal-cosmol) |
 | 2026-12-09 | MCMC | [複雑な尤度関数を持つ統計モデルにおけるMCMC法を用いたベイズ推定の検討](https://github.com/EngErdes/RecentPapers/tree/paper/20261209-scientific-african) |
