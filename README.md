@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | one shot | [WorldLearning：大規模言語モデルを用いた世界各国の「現地の楽しみ方」の可視化](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-worldlearning-visualizing-how-local-peop) |
 | 2026-12-10 | one shot | [Agentic Viewsを用いた複雑なText-to-SQL変換](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-complex-text-to-sql-with-agentic-views) |
 | 2026-12-10 | one shot | [多言語の二値感情分類におけるLLM生成データ拡張の条件付き有用性](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-conditional-utility-of-llm-generated-dat) |
 | 2026-12-10 | one shot | [UniResAvatar: 品質と計算コストを調整可能な1枚の画像から作るアニメーション対応3Dアバター](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-uniresavatar-multi-level-one-shot-animat) |
