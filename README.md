@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | reinforcement | [深層強化学習を用いた高次変調信号の非線形歪み補償](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-deep-reinforcement-learning-driven-compe) |
 | 2026-12-10 | reinforcement | [NOMAベースのRANスライシングネットワークにおけるリソース割り当てのための階層型深層強化学習アルゴリズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-a-hierarchical-deep-reinforcement-learni) |
 | 2026-12-10 | reinforcement | [高自由度アンテナ最適化のための適応型ガウス場強化学習手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-an-adaptive-gaussian-field-reinforcement) |
 | 2026-12-10 | reinforcement | [FGRNet：単一画像からの雨除去に向けた周波数強化およびゲート付きフィードフォワードネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-fgrnet-frequency-reinforcement-and-gated) |
