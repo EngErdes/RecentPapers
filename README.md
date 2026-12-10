@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | one shot | [報酬のために動く者はいるか？AIシステムの自己信念とインセンティブ](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-is-anyone-there-to-get-paid-self-beliefs) |
 | 2026-12-10 | one shot | [学習する量子集合体に関する独自の9つの実験](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-nine-experiments-of-my-own-on-a-learning) |
 | 2026-12-10 | one shot | [ステージ意識型制御と選択的ルーティングを用いた言語学習のためのシナリオ誘導型会話チュータリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-scenario-guided-conversational-tutoring) |
 | 2026-12-10 | one shot | [WorldLearning：大規模言語モデルを用いた世界各国の「現地の楽しみ方」の可視化](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-worldlearning-visualizing-how-local-peop) |
