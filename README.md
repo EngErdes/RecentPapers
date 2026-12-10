@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | one shot | [統一パスコーディングと構造考慮型補間を用いたフォント生成および多次元スタイル転送：伝統的書体の事例研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-font-generation-and-multi-dimensional-st) |
 | 2026-12-10 | one shot | [RF/EM回路およびシステムにおける知能化とセキュリティの進展](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-advances-towards-intelligence-and-securi) |
 | 2026-12-10 | one shot | [報酬のために動く者はいるか？AIシステムの自己信念とインセンティブ](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-is-anyone-there-to-get-paid-self-beliefs) |
 | 2026-12-10 | one shot | [学習する量子集合体に関する独自の9つの実験](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-nine-experiments-of-my-own-on-a-learning) |
