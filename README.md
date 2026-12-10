@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-10 | reinforcement | [マルチエージェントシステムのための強化学習に基づくイベントトリガー型最適制御](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-reinforcement-learning-based-event-trigg) |
 | 2026-12-10 | reinforcement | [オフライン強化学習におけるマルチモーダル対応のためのクラスタ重み付き模倣学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-cluster-weighted-imitation-learning-for) |
 | 2026-12-10 | reinforcement | [モデルベース強化学習を用いたデュアル偏波フィルタアンテナの最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-model-based-reinforcement-learning-optim) |
 | 2026-12-10 | reinforcement | [押し出し式バイオプリンティングのリアルタイム制御に向けた視覚ベースの強化学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261210-vision-based-reinforcement-learning-fram) |
