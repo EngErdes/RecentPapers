@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-11 | multi agent | [NatureSwarm：大規模LLMマルチエージェントシステムのための自然に触発された協調手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-natureswarm-nature-inspired-coordination) |
 | 2026-12-11 | multi agent | [大規模言語モデルベースのマルチエージェントシステムによる混相流シミュレーションの自動化と適応的パラメータ調整](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-large-language-model-based-multi-agent-s) |
 | 2026-12-11 | multi agent | [仮想発電所における電力・炭素市場の同時取引に向けたマルチエージェント深層強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-multi-agent-deep-reinforcement-learning) |
 | 2026-12-11 | multi agent | [柔軟なロボットセルにおける生産・物流協調スケジューリングのための非同期階層型マルチエージェント強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-asynchronous-hierarchical-multi-agent-re) |
