@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-11 | multi agent | [アラビア語方言対応の対話型コマースに向けて：マルチエージェント検索拡張生成（RAG）の批判的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-towards-dialect-aware-arabic-conversatio) |
 | 2026-12-11 | multi agent | [協調的知能に向けて：マルチエージェント連携のロードマップ](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-towards-collaborative-intelligence-a-roa) |
 | 2026-12-11 | Markov random"  ﬁelds | [縮小最適ステップ長を用いた統計的ブースティングのスペクトル的視点](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-a-spectral-view-on-statistical-boosting) |
 | 2026-12-11 | Markov random"  ﬁelds | [年金と定年年齢に向けた整合的なベイズ的男女別死亡率予測](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-coherent-bayesian-two-sex-mortality-fore) |
