@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-11 | rcpsp | [ASPを用いたリソース制約付きプロジェクトスケジューリング問題のモデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-modeling-the-resource-constrained-projec) |
 | 2026-12-11 | sparse coding | [座標としての単語：反事実的語彙基底によるスパース自己符号化器の代替](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-words-as-coordinates-replacing-sparse-au) |
 | 2026-12-11 | sparse coding | [複素数畳み込み稀疎コーディングを用いた圧縮SARイメージング](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-compressive-sar-imaging-via-complex-valu) |
 | 2026-12-11 | Bayesian hierarchical ... | [食料安全保障へのショックを画一的かつ独立とみなすことで生じるバイアス](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-the-bias-of-treating-shocks-to-food-secu) |
