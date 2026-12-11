@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-11 | Bayesian hierarchical ... | [食料安全保障へのショックを画一的かつ独立とみなすことで生じるバイアス](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-the-bias-of-treating-shocks-to-food-secu) |
 | 2026-12-11 | Bayesian hierarchical ... | [サブサハラアフリカにおける地域の緑化度は、大気中のPM2.5曝露と子供の呼吸器感染症との関連における空間的変動を説明できるか？](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-does-local-greenness-explain-spatial-var) |
 | 2026-12-11 | Bayesian hierarchical ... | [ディリクレ過程を用いた非類似度データのクラスタリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-clustering-dissimilarities-with-the-diri) |
 | 2026-12-11 | Bayesian hierarchical ... | [筋肉の成長は生まれつきか？サハラ以南アフリカ系とヨーロッパ系の若年男性における筋適応の遺伝的影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-born-to-grow-hereditary-influence-on-mus) |
