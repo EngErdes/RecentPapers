@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-11 | Markov random"  ﬁelds | [構造事前知識を活用したTomoSAR画像からの高速な建物ファサード再構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-structural-prior-driven-fast-fa-ade-reco) |
 | 2026-12-11 | Markov random"  ﬁelds | [ARモデルを用いたベイズ的グラフ信号の復元と予測](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-bayesian-graph-signal-recovery-and-predi) |
 | 2026-12-11 | rcpsp | [ASPを用いたリソース制約付きプロジェクトスケジューリング問題のモデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-modeling-the-resource-constrained-projec) |
 | 2026-12-11 | sparse coding | [座標としての単語：反事実的語彙基底によるスパース自己符号化器の代替](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-words-as-coordinates-replacing-sparse-au) |
