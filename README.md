@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-11 | multi agent | [仮想発電所における電力・炭素市場の同時取引に向けたマルチエージェント深層強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-multi-agent-deep-reinforcement-learning) |
 | 2026-12-11 | multi agent | [柔軟なロボットセルにおける生産・物流協調スケジューリングのための非同期階層型マルチエージェント強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-asynchronous-hierarchical-multi-agent-re) |
 | 2026-12-11 | multi agent | [経路最適化を超えて：中小企業の物流に向けたマルチエージェント強化学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-beyond-route-optimization-a-multi-agent) |
 | 2026-12-11 | multi agent | [アラビア語方言対応の対話型コマースに向けて：マルチエージェント検索拡張生成（RAG）の批判的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-towards-dialect-aware-arabic-conversatio) |
