@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-12 | multi agent | [アンカーによる世界：3Dアンカーを用いた一貫性のあるマルチエージェント世界生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-worlds-at-anchor-consistent-multi-agent) |
 | 2026-12-12 | multi agent | [準構造的にバランスの取れた符号付きネットワークにおけるマルチエージェントシステムの二部群れ形成](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-bipartite-flocking-for-multi-agent-syste) |
 | 2026-12-11 | multi agent | [NatureSwarm：大規模LLMマルチエージェントシステムのための自然に触発された協調手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-natureswarm-nature-inspired-coordination) |
 | 2026-12-11 | multi agent | [大規模言語モデルベースのマルチエージェントシステムによる混相流シミュレーションの自動化と適応的パラメータ調整](https://github.com/EngErdes/RecentPapers/tree/paper/20261211-large-language-model-based-multi-agent-s) |
