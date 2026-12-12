@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-12 | Secure Computing | [AIが牽引するコンピュータサイエンスの変革：包括的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-ai-driven-transformation-of-computer-sci) |
 | 2026-12-12 | multi agent | [知っていることと決めることは別：マルチエージェント系における対称性の破れと所有権](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-knowing-is-not-deciding-symmetry-breakin) |
 | 2026-12-12 | multi agent | [アンカーによる世界：3Dアンカーを用いた一貫性のあるマルチエージェント世界生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-worlds-at-anchor-consistent-multi-agent) |
 | 2026-12-12 | multi agent | [準構造的にバランスの取れた符号付きネットワークにおけるマルチエージェントシステムの二部群れ形成](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-bipartite-flocking-for-multi-agent-syste) |
