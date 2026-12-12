@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-12 | Open-Vocabulary Object ... | [SAKI: オープン語彙の高密度認識のための意味を考慮したマスク蒸留](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-saki-semantic-aware-mask-distillation-fo) |
 | 2026-12-12 | quadratic assignment problem | [ランク1の線形項が直交トレース最小化問題をNP困難にする](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-a-rank-one-linear-term-makes-orthogonal) |
 | 2026-12-12 | quadratic assignment problem | [拡張二重非負下界を用いた大規模二次割当問題の解決](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-solving-large-quadratic-assignment-probl) |
 | 2026-12-12 | quadratic assignment problem | [2次割当問題に対する拡張された二重非負下界](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-an-extended-doubly-nonnegative-bound-for) |
