@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-12 | Secure Computing | [Armpass: 音響信号を利用した2要素スワイプカード認証システム](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-armpass-a-two-factor-swiping-card-authen) |
 | 2026-12-12 | Secure Computing | [PQCにおけるAI駆動型暗号解読とプロトコル層セキュリティに関する包括的調査](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-a-survey-on-ai-driven-cryptanalysis-and) |
 | 2026-12-12 | Secure Computing | [非特権計算環境におけるキャッシュ常駐型暗号鍵保護：アーキテクチャ、脅威境界、およびセキュアな実行](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-cache-resident-cryptographic-key-protect) |
 | 2026-12-12 | Secure Computing | [AIエージェント間の安全な協力のための暗号技術](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-cryptography-for-secure-cooperation-amon) |
