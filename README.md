@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-12 | Secure Computing | [強固な鍵保護のためのキャッシュ常駐型暗号計算：非特権実行、メモリ残留性、およびセキュアシステム設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-cache-resident-cryptographic-computation) |
 | 2026-12-12 | Secure Computing | [Alert2Event：振る舞いモデリングによる効率的なセキュリティアラート分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-alert2event-efficient-security-alert-ana) |
 | 2026-12-12 | Secure Computing | [AIが牽引するコンピュータサイエンスの変革：包括的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-ai-driven-transformation-of-computer-sci) |
 | 2026-12-12 | multi agent | [知っていることと決めることは別：マルチエージェント系における対称性の破れと所有権](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-knowing-is-not-deciding-symmetry-breakin) |
