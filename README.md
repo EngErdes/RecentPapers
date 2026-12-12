@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-12 | quadratic assignment problem | [2次割当問題に対する拡張された二重非負下界](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-an-extended-doubly-nonnegative-bound-for) |
 | 2026-12-12 | Secure Computing | [PDOLens: EtherCATネットワークにおけるプロセスデータの情報理論的リバースエンジニアリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-pdolens-information-theoretic-reverse-en) |
 | 2026-12-12 | Secure Computing | [ブロックチェーン・フィッシング：委任アカウントにおけるEIP-7702攻撃の分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-blockchain-phishing-eip-7702-attacks-in) |
 | 2026-12-12 | Secure Computing | [FedAgent: マルチエージェント・セキュリティイベント検知のための分散型プライバシー保護連合学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-fedagent-a-decentralized-privacy-preserv) |
