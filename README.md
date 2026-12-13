@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | Markov random"  ﬁelds | [マルコフ決定過程と強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-markov-decision-processes-and-reinforcem) |
 | 2026-12-12 | Open-Vocabulary Object ... | [RealityGraph：拡張現実における豊かなオブジェクト関係を考慮した意味論的シーングラフ](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-realitygraph-semantic-scene-graphs-with) |
 | 2026-12-12 | Open-Vocabulary Object ... | [自然言語対話型ロボット把持のための意味解析と深度復元を強化したVision-Language-Actionフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-a-semantic-parsing-and-depth-restoration) |
 | 2026-12-12 | Open-Vocabulary Object ... | [オープンボキャブラリー3次元屋内シーンセグメンテーション：系統的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-open-vocabulary-3d-indoor-scene-segmenta) |
