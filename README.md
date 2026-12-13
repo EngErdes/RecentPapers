@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | sparse coding | [神経活動の幾何学、ダイナミクス、およびコーディング](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-geometry-dynamics-and-coding-of-neural-a) |
 | 2026-12-13 | sparse coding | [明示的な混合ノイズモデリングを伴う畳み込み疎表現を用いたハイパースペクトル画像の異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-anomaly-detection-in-hyperspectral-image) |
 | 2026-12-13 | quadratic assignment problem | [HPCのための実用的な設計言語としての量子アルゴリズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-quantum-algorithms-as-a-practical-design) |
 | 2026-12-13 | distributed deep learning ... | [PreemptWise: 生存モデルによる弾力的チェックポインティングと、ハイブリッドクラウド上の先取り可能GPUにおけるリスク認識に基づいた深層学習ジョブの配置](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-preemptwise-survival-model-guided-elasti) |
