@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | kalman filter  "anomaly ... | [鉄道軌道検測のための小型マルチセンサシステムの設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-design-of-a-compact-multisensor-system-f) |
 | 2026-12-13 | kalman filter  "anomaly ... | [劣決定観測下における磁気浮上式鉄道の懸架用電磁石の時間変化ゲイン逆変換と故障検知手法に関する研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-a-study-on-time-varying-gain-inversion-a) |
 | 2026-12-13 | kalman filter  "anomaly ... | [推定器の残差シーケンスを用いたGNSSスプーフィング・パラメータの推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-inferring-gnss-spoofing-parameters-from) |
 | 2026-12-13 | rcpsp | [受注生産システムにおける動的な総合生産計画](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-dynamic-aggregate-planning-of-a-make-to) |
