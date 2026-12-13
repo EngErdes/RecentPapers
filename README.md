@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | distributed deep learning ... | [PreemptWise: 生存モデルによる弾力的チェックポインティングと、ハイブリッドクラウド上の先取り可能GPUにおけるリスク認識に基づいた深層学習ジョブの配置](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-preemptwise-survival-model-guided-elasti) |
 | 2026-12-13 | Markov random"  ﬁelds | [医療情報検索手法の比較研究：クエリ拡張、用語の重み付け、知識モデリングに関するPRISMAに基づく系統的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-comparative-study-of-medical-information) |
 | 2026-12-13 | Markov random"  ﬁelds | [マルコフ決定過程と強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-markov-decision-processes-and-reinforcem) |
 | 2026-12-12 | Open-Vocabulary Object ... | [RealityGraph：拡張現実における豊かなオブジェクト関係を考慮した意味論的シーングラフ](https://github.com/EngErdes/RecentPapers/tree/paper/20261212-realitygraph-semantic-scene-graphs-with) |
