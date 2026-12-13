@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | Federated Learning | [分散型エネルギーインテリジェンス：電力需要予測に向けた連合学習下の時系列アルゴリズムのベンチマーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-decentralized-energy-intelligence-benchm) |
 | 2026-12-13 | Federated Learning | [軽量なsignSGD連邦学習のためのエンドツーエンド秘密計算集約](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-end-to-end-secure-aggregation-for-lightw) |
 | 2026-12-13 | Federated Learning | [エッジを守る（CFL-Phish）：マルチモーダルフィッシング検知のためのゼロトラストを備えたプライバシー保護継続的連合学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-securing-the-edge-cfl-phish-a-privacy-pr) |
 | 2026-12-13 | Federated Learning | [相互接続されたマイクログリッドにおける共同侵入検知のための連合学習と許可型ブロックチェーン：プライバシー、信頼性、ネットワーク性能に関するレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-federated-learning-and-permissioned-bloc) |
