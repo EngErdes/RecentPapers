@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | Federated Learning | [相互接続されたマイクログリッドにおける共同侵入検知のための連合学習と許可型ブロックチェーン：プライバシー、信頼性、ネットワーク性能に関するレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-federated-learning-and-permissioned-bloc) |
 | 2026-12-13 | Federated Learning | [Babel-FL: 埋め込みレベルの連合学習におけるバックボーンの多様性によるバックドアの封じ込め](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-babel-fl-backbone-heterogeneity-confines) |
 | 2026-12-13 | Federated Learning | [BEFLSim：ブロックチェーンを活用した連合学習シミュレータ](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-beflsim-blockchain-enabled-federated-lea) |
 | 2026-12-13 | Federated Learning | [局所学習を用いたスパイキングニューラルネットワークによる連合学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-federated-learning-with-locally-learned) |
