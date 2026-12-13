@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-13 | Federated Learning | [連合学習に基づく異種時空間グラフニューラルネットワークによるアクティブ交通予測](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-federated-learning-based-heterogeneous-s) |
 | 2026-12-13 | Federated Learning | [IoTネットワーク向けフェデレーテッドGANを用いた遅延最適化階層型UAV-MEC連合学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-delay-optimized-hierarchical-uav-mec-fed) |
 | 2026-12-13 | Federated Learning | [太陽光発電システムの異常検知と性能監視のための連合学習を用いた期待電力リファレンス](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-federated-learning-expected-power-refere) |
 | 2026-12-13 | kalman filter  "anomaly ... | [鉄道軌道検測のための小型マルチセンサシステムの設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261213-design-of-a-compact-multisensor-system-f) |
