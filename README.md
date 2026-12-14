@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | optimization | [水素およびCNGを燃料とするディーゼルエンジンのためのハイブリッド深層学習モデルに基づくパラメータ最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-hybrid-deep-learning-models-based-parame) |
 | 2026-12-14 | optimization | [固体酸化物電解システムの用途指向型階層的最適化手法：運転領域、熱統合、および多流体熱交換器の統合](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-application-oriented-hierarchical-optimi) |
 | 2026-12-14 | optimization | [ディープラーニングにおける最適化の本質](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-the-nature-of-optimization-in-deep-learn) |
 | 2026-12-14 | optimization | [染色体外DNAコピー数の動的最適化が腫瘍の成長を促進する](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-dynamic-optimization-of-extrachromosomal) |
