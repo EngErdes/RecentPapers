@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | optimization | [大規模多目的最適化問題のための適応的探索・進化最適化とその応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-adaptive-searching-and-evolving-optimiza) |
 | 2026-12-14 | optimization | [次世代船舶用潤滑油：持続可能な配合とインテリジェントなエンジン最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-next-generation-marine-lubricants-sustai) |
 | 2026-12-14 | optimization | [機能性再構成米：加工技術、栄養強化戦略、および品質最適化－ナラティブレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-functional-reconstituted-rice-processing) |
 | 2026-12-14 | ALS | [筋萎縮性側索硬化症（ALS）における変形性関節症様表現型：患者の臨床観察とSOD1G93Aマウスの病理学的特徴づけ](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-osteoarthritis-like-phenotype-in-amyotro) |
