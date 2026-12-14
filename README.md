@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | optimization | [固体酸化物電解システムの用途指向型階層的最適化手法：運転領域、熱統合、および多流体熱交換器の統合](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-application-oriented-hierarchical-optimi) |
 | 2026-12-14 | optimization | [ディープラーニングにおける最適化の本質](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-the-nature-of-optimization-in-deep-learn) |
 | 2026-12-14 | optimization | [染色体外DNAコピー数の動的最適化が腫瘍の成長を促進する](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-dynamic-optimization-of-extrachromosomal) |
 | 2026-12-14 | optimization | [UAVによるデータ収集と最適化を用いた地震後の道路復旧における不確実性の低減](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-reducing-uncertainty-in-post-earthquake) |
