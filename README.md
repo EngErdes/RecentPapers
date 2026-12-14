@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | ALS | [筋萎縮性側索硬化症（ALS）様の臨床像を呈する脊髄小脳失調症3型：症例シリーズ](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-spinocerebellar-ataxia-type-3-with-amyot) |
 | 2026-12-14 | ALS | [反復的な頭部衝撃と筋萎縮性側索硬化症（ALS）の因果関係に対するブラッドフォード・ヒル判定基準の適用](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-applying-the-bradford-hill-criteria-for) |
 | 2026-12-14 | ALS | [収束的な多重メカニズム疾患としての筋萎縮性側索硬化症：精密医療への示唆](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-amyotrophic-lateral-sclerosis-as-a-conve) |
 | 2026-12-14 | ALS | [筋萎縮性側索硬化症（ALS）における軸索初節の構造と脆弱性](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-axon-initial-segment-architecture-and-vu) |
