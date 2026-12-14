@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | ALS | [収束的な多重メカニズム疾患としての筋萎縮性側索硬化症：精密医療への示唆](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-amyotrophic-lateral-sclerosis-as-a-conve) |
 | 2026-12-14 | ALS | [筋萎縮性側索硬化症（ALS）における軸索初節の構造と脆弱性](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-axon-initial-segment-architecture-and-vu) |
 | 2026-12-14 | ALS | [筋萎縮性側索硬化症（ALS）におけるAPOE ε4に関連した全身性免疫エンドフェノタイプ：縦断的プロテオミクスバイオマーカー研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-apoe-4-associated-systemic-immune-endoph) |
 | 2026-12-14 | ALS | [筋萎縮性側索硬化症（ALS）における脳糖代謝の遺伝子型に関連した不均一性：マルチモーダル18F-FDG PET研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-genotype-associated-heterogeneity-of-bra) |
