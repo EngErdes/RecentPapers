@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | optimization | [肉製品における多次元風味調節技術：調節経路、作用機序、およびターゲットを絞った風味最適化戦略](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-multidimensional-flavor-regulation-techn) |
 | 2026-12-14 | optimization | [大規模多目的最適化問題のための適応的探索・進化最適化とその応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-adaptive-searching-and-evolving-optimiza) |
 | 2026-12-14 | optimization | [次世代船舶用潤滑油：持続可能な配合とインテリジェントなエンジン最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-next-generation-marine-lubricants-sustai) |
 | 2026-12-14 | optimization | [機能性再構成米：加工技術、栄養強化戦略、および品質最適化－ナラティブレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-functional-reconstituted-rice-processing) |
