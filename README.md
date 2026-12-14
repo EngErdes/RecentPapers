@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-14 | optimization | [ディープラーニングにおける最適化の本質](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-the-nature-of-optimization-in-deep-learn) |
 | 2026-12-14 | optimization | [染色体外DNAコピー数の動的最適化が腫瘍の成長を促進する](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-dynamic-optimization-of-extrachromosomal) |
 | 2026-12-14 | optimization | [UAVによるデータ収集と最適化を用いた地震後の道路復旧における不確実性の低減](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-reducing-uncertainty-in-post-earthquake) |
 | 2026-12-14 | optimization | [肉製品における多次元風味調節技術：調節経路、作用機序、およびターゲットを絞った風味最適化戦略](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-multidimensional-flavor-regulation-techn) |
