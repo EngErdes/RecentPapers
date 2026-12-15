@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | kalman filter  "anomaly ... | [回転機械のデータ効率的なインテリジェント監視](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-data-efficient-intelligent-monitoring-of) |
 | 2026-12-16 | kalman filter  "anomaly ... | [次数畳み込み加算と改良型VKFに基づくガスタービン翼振動のタコレス再構成および故障警告](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-tacholess-reconstruction-and-fault-warni) |
 | 2026-12-14 | optimization | [LCZに基づく空間構成最適化による動的な都市熱曝露の軽減：ILP-WRF-ML統合フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-mitigating-dynamic-urban-heat-exposure-t) |
 | 2026-12-14 | optimization | [水素およびCNGを燃料とするディーゼルエンジンのためのハイブリッド深層学習モデルに基づくパラメータ最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261214-hybrid-deep-learning-models-based-parame) |
