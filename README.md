@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | generalized assignment ... | [Opt-Arena: 三部グラフを用いた最適化モデリングデータの評価・選択・生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-opt-arena-evaluating-selecting-and-gener) |
 | 2026-12-16 | generalized assignment ... | [連合型エッジサービス配置における実行可能スパース性の役割](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-on-the-role-of-feasibility-sparsity-in-f) |
 | 2026-12-16 | distributed deep learning ... | [定期的な同期はいつ「精度までの時間」を改善するか？物理・エミュレートされた広域ネットワークにおけるデータ並列深層学習の特性評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-when-does-periodic-synchronization-impro) |
 | 2026-12-16 | distributed deep learning ... | [分散学習と連合学習の進展：アルゴリズムと応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-advances-in-distributed-and-federated-le) |
