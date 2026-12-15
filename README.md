@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | ALS | [筋萎縮性側索硬化症（ALS）、炎症性および遺伝性末梢神経障害における迷走神経の高解像度超音波検査パターン](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-pattern-of-vaugs-nerve-high-resolution-u) |
 | 2026-12-16 | ALS | [C9ORF72遺伝子変異を伴う筋萎縮性側索硬化症（ALS）における認知予備能の役割：FDG-PETを用いた研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-the-role-of-cognitive-reserve-in-amyotro) |
 | 2026-12-16 | ALS | [多世代筋萎縮性側索硬化症家系におけるTARDBP p.G376D変異の年齢依存的浸透率](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-age-dependent-penetrance-of-tardbp-p-g37) |
 | 2026-12-16 | ALS | [microRNA-33はALSのiPS細胞由来運動ニューロンにおけるTDP-43の異常を抑制する](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-microrna-33-attenuates-tdp-43-dysregulat) |
