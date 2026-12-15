@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | ALS | [筋萎縮性側索硬化症（ALS）に対する間葉系幹細胞療法の分子メカニズムから臨床応用まで](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-mesenchymal-stem-cell-based-therapies-fo) |
 | 2026-12-16 | quadratic assignment problem | [分散型量子コンピューティングにおける忠実度を考慮した量子ビット配置メカニズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-fidelity-aware-qubit-placement-mechanism) |
 | 2026-12-16 | Markov random"  ﬁelds | [Dynamic Worldにおける地表水マップの自動サブピクセル精細化](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-automatic-sub-pixel-refinement-of-surfac) |
 | 2026-12-16 | Markov random"  ﬁelds | [デジタルツイン外部対照を用いたハイブリッド対照群設計による再発・難治性多発性骨髄腫の臨床試験期間の短縮：ベイズ動的モデルと頻度論的手法の比較](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-digital-twin-external-controls-in-a-hybr) |
