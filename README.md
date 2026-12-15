@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | Markov random"  ﬁelds | [デジタルツイン外部対照を用いたハイブリッド対照群設計による再発・難治性多発性骨髄腫の臨床試験期間の短縮：ベイズ動的モデルと頻度論的手法の比較](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-digital-twin-external-controls-in-a-hybr) |
 | 2026-12-16 | Markov random"  ﬁelds | [3次元画像解析と合成に関するDFGリサーチ・トレーニング・グループの歩み](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-the-dfg-research-training-group-on-three) |
 | 2026-12-16 | generalized assignment ... | [Opt-Arena: 三部グラフを用いた最適化モデリングデータの評価・選択・生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-opt-arena-evaluating-selecting-and-gener) |
 | 2026-12-16 | generalized assignment ... | [連合型エッジサービス配置における実行可能スパース性の役割](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-on-the-role-of-feasibility-sparsity-in-f) |
