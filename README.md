@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | ALS | [多世代筋萎縮性側索硬化症家系におけるTARDBP p.G376D変異の年齢依存的浸透率](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-age-dependent-penetrance-of-tardbp-p-g37) |
 | 2026-12-16 | ALS | [microRNA-33はALSのiPS細胞由来運動ニューロンにおけるTDP-43の異常を抑制する](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-microrna-33-attenuates-tdp-43-dysregulat) |
 | 2026-12-16 | ALS | [筋萎縮性側索硬化症（ALS）に対する間葉系幹細胞療法の分子メカニズムから臨床応用まで](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-mesenchymal-stem-cell-based-therapies-fo) |
 | 2026-12-16 | quadratic assignment problem | [分散型量子コンピューティングにおける忠実度を考慮した量子ビット配置メカニズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-fidelity-aware-qubit-placement-mechanism) |
