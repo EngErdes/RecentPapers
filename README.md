@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | ALS | [TDP-43摂動由来のスプライシングスコアによるALSの識別と、死後脊髄における生存期間およびTDP-43病理との相関](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-a-tdp-43-perturbation-derived-splicing-s) |
 | 2026-12-16 | ALS | [筋萎縮性側索硬化症（ALS）におけるmiRNA介在型mTOR制御異常への化学反応ネットワークアプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-a-chemical-reaction-network-approach-to) |
 | 2026-12-16 | ALS | [ALSにおける涙液バイオマーカー：生体試料を横断したNULISA研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-tear-fluid-biomarkers-for-als-a-cross-bi) |
 | 2026-12-16 | ALS | [筋萎縮性側索硬化症（ALS）、炎症性および遺伝性末梢神経障害における迷走神経の高解像度超音波検査パターン](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-pattern-of-vaugs-nerve-high-resolution-u) |
