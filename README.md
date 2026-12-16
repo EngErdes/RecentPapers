@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | Bayesian hierarchical ... | [ケタミンが神経の複雑性に与える変化：混合モデル、ベイズ法、置換検定を用いた多角的EEGクロスオーバー研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-ketamine-induces-changes-in-neural-compl) |
 | 2026-12-16 | Bayesian hierarchical ... | [観測農場データのベイズ階層モデリングによる冷却システムが乳量に与える経済的影響の推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-estimating-the-economic-impact-of-coolin) |
 | 2026-12-16 | ALS | [ハンガリーにおけるACCアーゼおよびALS阻害剤耐性ノスズメッポウの初確認](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-first-occurrence-of-blackgrass-biotypes) |
 | 2026-12-16 | ALS | [C9orf72関連ALSにおける広範な皮質・皮質下ヘモジデリン沈着：症例報告とアミロイド関連微小血管症への洞察](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-widespread-cortico-subcortical-hemosider) |
