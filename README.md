@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | Federated Learning | [モバイルエッジネットワークにおける階層型連合学習のためのデータ品質を考慮したクライアント・エッジ連携とインセンティブ最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-data-quality-aware-client-edge-associati) |
 | 2026-12-16 | Federated Learning | [非均質な分散型連合学習のための安定したモーメンタム加速ニューラル正接カーネル](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-stable-momentum-accelerated-neural-tange) |
 | 2026-12-16 | Federated Learning | [FedSADF: 識別的なセマンティックアンカー駆動によるパーソナライズ連合学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-fedsadf-discriminative-semantic-anchor-d) |
 | 2026-12-16 | Federated Learning | [MultiFDC: 動的クロス集約による多対多連合学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-multifdc-a-multi-to-multi-federated-lear) |
