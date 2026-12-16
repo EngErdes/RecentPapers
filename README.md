@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | Bayesian hierarchical ... | [計量経済学理論に関するエッセイ集：グループ化されたGMMのための準ベイズ階層モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-essays-in-econometric-theory) |
 | 2026-12-16 | Bayesian hierarchical ... | [中国の中高年における無歯顎発生の社会経済的不平等：CHARLSを用いた縦断的ベイズ反事実分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-socioeconomic-inequality-in-incident-ede) |
 | 2026-12-16 | Bayesian hierarchical ... | [直近の試合パフォーマンスはEloレーティングを超えてベイズ統計によるサッカー予測を改善するか？：欧州5大リーグからの証拠](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-does-recent-match-performance-improve-ba) |
 | 2026-12-16 | Bayesian hierarchical ... | [TP53変異を伴う高リスク骨髄異形成症候群の生存率ベンチマークの策定：臨床試験の系統的レビューおよびメタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-establishing-survival-benchmarks-for-tp5) |
