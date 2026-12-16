@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | Bayesian hierarchical ... | [TP53変異を伴う高リスク骨髄異形成症候群の生存率ベンチマークの策定：臨床試験の系統的レビューおよびメタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-establishing-survival-benchmarks-for-tp5) |
 | 2026-12-16 | Bayesian hierarchical ... | [極端気象の10年気候予測の後処理に向けた空間ベイズ分位点回帰](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-spatial-bayesian-quantile-regression-for) |
 | 2026-12-16 | Bayesian hierarchical ... | [モバイルマネーは生活を向上させるか？：ベイズ統計による証拠集約のアプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-does-mobile-money-improve-livelihoods-a) |
 | 2026-12-16 | Bayesian hierarchical ... | [ケタミンが神経の複雑性に与える変化：混合モデル、ベイズ法、置換検定を用いた多角的EEGクロスオーバー研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-ketamine-induces-changes-in-neural-compl) |
