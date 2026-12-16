@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-16 | Federated Learning | [MultiFDC: 動的クロス集約による多対多連合学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-multifdc-a-multi-to-multi-federated-lear) |
 | 2026-12-16 | Bayesian hierarchical ... | [経済複雑性と炭素排出量：条件付き能力アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-economic-complexity-and-carbon-emissions) |
 | 2026-12-16 | Bayesian hierarchical ... | [Hans免疫染色法と遺伝子解析の臨床的比較：予後予測の非劣性メタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-clinical-impact-of-cell-of-origin-determ) |
 | 2026-12-16 | Bayesian hierarchical ... | [計量経済学理論に関するエッセイ集：グループ化されたGMMのための準ベイズ階層モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-essays-in-econometric-theory) |
