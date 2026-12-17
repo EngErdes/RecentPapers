@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-17 | Federated Learning | [モバイルエッジネットワークにおける効率的な連合学習のためのモデル枝刈りとリソース割り当ての同時最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261217-joint-model-pruning-and-resource-allocat) |
 | 2026-12-16 | Federated Learning | [光ネットワークにおけるQoT推定のためのプライバシー保護型横断的連合学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-privacy-preserving-horizontal-federated) |
 | 2026-12-16 | Federated Learning | [FedAegis: シャード化されたブロックチェーン上でのzk-SNARKsを用いた安全で信頼性の高い連合学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-fedaegis-secure-and-credible-federated-l) |
 | 2026-12-16 | Federated Learning | [モバイルエッジネットワークにおける階層型連合学習のためのデータ品質を考慮したクライアント・エッジ連携とインセンティブ最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261216-data-quality-aware-client-edge-associati) |
