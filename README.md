@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-18 | Bayesian hierarchical ... | [The Age Machine: Gaia DR3主系列星のための星震学校正済み恒星年齢推定ツール](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-the-age-machine-a-tool-for-estimating-as) |
 | 2026-12-18 | Bayesian hierarchical ... | [2016年から2025年の日本における先天梅毒症例に基づいた梅毒発生率の推定：モデリング研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-estimating-the-incidence-of-syphilis-fro) |
 | 2026-12-18 | Bayesian hierarchical ... | [GB-SARを用いた橋梁の動的変位モニタリングにおける距離依存の観測劣化に基づく不確実性モデリングと適応的再構成](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-range-dependent-observation-degradation) |
 | 2026-12-18 | Bayesian hierarchical ... | [オープン教育大学における高度統計学の成績に影響を与える要因分析：ベイズ的エラスティックネット手法の適用](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-the-bayesian-method-with-elastic-net-tec) |
