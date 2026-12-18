@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-18 | zero shot | [組み込みアプリケーションに向けた属性ネットワークと知識グラフを統合したゼロショット学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-a-zero-shot-learning-framework-combining) |
 | 2026-12-18 | bayesian network | [バーチャル病棟：医療教育におけるAIとVRの活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-the-virtual-ward-ai-and-virtual-reality) |
 | 2026-12-18 | bayesian network | [BLE測距におけるニューラルネットワークの活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-application-of-neural-networks-in-ble-ra) |
 | 2026-12-18 | bayesian network | [自律的な果実収穫のための協調型マルチロボットシステム](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-cooperative-multi-robot-system-for-auton) |
