@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-18 | Bayesian hierarchical ... | [GB-SARを用いた橋梁の動的変位モニタリングにおける距離依存の観測劣化に基づく不確実性モデリングと適応的再構成](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-range-dependent-observation-degradation) |
 | 2026-12-18 | Bayesian hierarchical ... | [オープン教育大学における高度統計学の成績に影響を与える要因分析：ベイズ的エラスティックネット手法の適用](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-the-bayesian-method-with-elastic-net-tec) |
 | 2026-12-18 | Bayesian hierarchical ... | [ヒトの老化における年齢関連トランスクリプトーム不均一性と差次的遺伝子発現のベイズモデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-bayesian-modeling-of-age-associated-tran) |
 | 2026-12-18 | kernel density estimation | [MP-LSDEMを用いた不規則な粒子間におけるカルサイトブリッジの引張破壊の解明](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-resolving-tensile-failure-of-calcite-bri) |
