@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-18 | kernel density estimation | [黄河流域都市における新質生産力の時空間的特徴と駆動要因：新発展理念の視点から](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-spatiotemporal-characteristics-and-drivi) |
 | 2026-12-18 | kernel density estimation | [KaDDP：モード一貫性のある軌道選択のためのカルマンフィルタに着想を得た密度拡散ポリシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-kaddp-kalman-inspired-density-diffusion) |
 | 2026-12-17 | Federated Learning | [IoTにおける持続可能なブロックチェーン基盤連合学習のための省電力検証計算：ゲーム理論を用いた学習型抜き打ち検査手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261217-energy-efficient-verification-computing) |
 | 2026-12-17 | Federated Learning | [S2RA-SA: 連合学習における集約勾配からのサンプル再構成の解明](https://github.com/EngErdes/RecentPapers/tree/paper/20261217-s2ra-sa-revealing-sample-reconstruction) |
