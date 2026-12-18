@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-18 | kernel density estimation | [鳥類の渡り経路と越冬分布の空間解析：カーネル密度推定を用いた重要エリアの特定](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-avian-research) |
 | 2026-12-18 | kernel density estimation | [砕屑性ジルコン年代スペクトルの固定エンドメンバー（教師ありNMF）アンミキシング：文献に基づくシナリオによる再現可能なベンチマーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-fixed-endmember-supervised-nmf-unmixing) |
 | 2026-12-18 | kernel density estimation | [黄河流域都市における新質生産力の時空間的特徴と駆動要因：新発展理念の視点から](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-spatiotemporal-characteristics-and-drivi) |
 | 2026-12-18 | kernel density estimation | [KaDDP：モード一貫性のある軌道選択のためのカルマンフィルタに着想を得た密度拡散ポリシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-kaddp-kalman-inspired-density-diffusion) |
