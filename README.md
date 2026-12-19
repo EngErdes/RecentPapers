@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-19 | Multi Camera Tracking | [ビジョンベースの太陽光発電監視と制御のためのマルチモード最適カメラ配置フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-a-multi-mode-optimal-camera-placement-fr) |
 | 2026-12-19 | Multi Camera Tracking | [YOLOv8とDeepSORTを用いた解像度に依存しないリアルタイム車両計測](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-resolution-independent-real-time-vehicle) |
 | 2026-12-19 | Multi Camera Tracking | [汎用IPカメラをスマート生体認証ノードへ：リアルタイム顔認識のためのハイブリッド・エッジクラウド・アーキテクチャ](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-transforming-commodity-ip-cameras-into-s) |
 | 2026-12-19 | Multi Camera Tracking | [汎用ソフトウェアから研究室固有の手法へ：コーディングエージェントによる動物トラッキングの支援](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-from-general-purpose-software-to-laborat) |
