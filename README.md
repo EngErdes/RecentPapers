@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-19 | differential privacy | [医療機械学習における差分プライバシー：手法とパフォーマンスのトレードオフに関するレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-differential-privacy-in-medical-machine) |
 | 2026-12-19 | differential privacy | [二値応答を伴う測定誤差モデルにおける差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-differential-privacy-for-measurement-err) |
 | 2026-12-19 | differential privacy | [解きほぐされた音声成分間における差分プライバシーの予算割り当て](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-budgeting-differential-privacy-across-di) |
 | 2026-12-19 | differential privacy | [FaceDiP: 大規模オープンセット顔認識のための個人単位の差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-facedip-identity-level-differential-priv) |
