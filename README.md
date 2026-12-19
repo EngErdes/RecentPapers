@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-19 | differential privacy | [FaceDiP: 大規模オープンセット顔認識のための個人単位の差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-facedip-identity-level-differential-priv) |
 | 2026-12-18 | zero shot | [テスト時グラフ再較正：グラフ基盤モデルのための頑健なゼロショット推論の強化](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-test-time-graph-recalibration-enhancing) |
 | 2026-12-18 | zero shot | [GLA-HOI: ゼロショット人間・物体相互作用検出のための幾何学的局所認識](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-gla-hoi-geometric-local-awareness-for-ze) |
 | 2026-12-18 | zero shot | [MGD-HOI: ゼロショット人間・物体相互作用検出のための多粒度曖昧さ回避](https://github.com/EngErdes/RecentPapers/tree/paper/20261218-mgd-hoi-multi-granularity-disambiguation) |
