@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-19 | differential privacy | [クロスサイロ連合学習における公平性制約付き適応型Rényi差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-fairness-constrained-adaptive-r-nyi-diff) |
 | 2026-12-19 | differential privacy | [信頼できる連合学習型臨床意思決定支援のための不確実性ガイド付き適応的差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-uncertainty-guided-adaptive-differential) |
 | 2026-12-19 | differential privacy | [量子差分プライバシーシミュレーションにおける実験的なプライバシー予算定量的評価の研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-a-study-of-experimental-privacy-budget-q) |
 | 2026-12-19 | differential privacy | [エッジコンピューティング向けパーソナライズ型ローカル差分プライバシー保護メカニズムの研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-research-on-personalized-local-different) |
