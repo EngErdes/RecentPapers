@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-19 | Multi Camera Tracking | [衝突試験におけるエネルギー散逸解析のための写真測量を用いた3次元破片追跡と形状復元](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-photogrammetric-3d-fragment-tracking-and) |
 | 2026-12-19 | Multi Camera Tracking | [EgoREACH：仕事現場におけるアクション、カメラ軌跡、3D手形状のリアルワールド一人称視点データセット](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-egoreach-a-real-world-egocentric-dataset) |
 | 2026-12-19 | Multi Camera Tracking | [Panoptes：生体内形状および変形測定のためのオープンソース多重カメラ3Dデジタル画像相関フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-panoptes-an-open-source-multi-camera-3d) |
 | 2026-12-19 | Multi Camera Tracking | [ID情報とマルチカメラ追跡を統合した店舗内人物トラッキングシステム](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-the-id-portrait-with-minors-counted-unde) |
