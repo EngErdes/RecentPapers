@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | zero shot | [ゼロショット異常検知のための整合性を考慮した物体非依存型プロンプト学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-consistency-aware-object-agnostic-prompt) |
 | 2026-12-20 | kernel density estimation | [ビランシャール近郊農村における社会的・経済的・インフラ指標に基づく開発レジリエンス能力の空間分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-spatial-analysis-of-the-developmental-re) |
 | 2026-12-20 | kernel density estimation | [有害廃棄物処理場への近接性やPM2.5曝露が治療抵抗性炎症性腸疾患（DTT-IBD）に与える影響の地理空間解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-109-geospatial-analysis-of-environmental) |
 | 2026-12-20 | kernel density estimation | [ハイパーグラフ事前制約付き代理モデルに基づく海底クランプコネクタの信頼性評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-reliability-assessment-of-a-subsea-clamp) |
