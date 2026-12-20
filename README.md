@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | kernel density estimation | [離散製造における造船所圧縮空気システムの最適スケジューリングに向けた確率モデリングと教師あり学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-probabilistic-modelling-and-supervised-l) |
 | 2026-12-20 | kernel density estimation | [中国における省レベルの医療サービス効率と空間的波及効果の評価：2009年から2021年のパネルデータ分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-evaluating-provincial-healthcare-service) |
 | 2026-12-20 | kernel density estimation | [最小間隔の中点とその最頻値推定への応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-minimum-spacing-midpoints-and-their-appl) |
 | 2026-12-20 | kernel density estimation | [空中戦闘プラットフォーム向け戦術的脅威回避システム：確率的脅威マップと飛行力学を組み込んだ深層強化学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-tactical-threat-avoidance-system-for-aer) |
