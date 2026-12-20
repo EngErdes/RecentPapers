@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | zero shot | [SAFARI：ゼロショット物体ナビゲーションのための機能領域に着目した標的適応型探索](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-safari-target-adaptive-search-over-funct) |
 | 2026-12-20 | zero shot | [ViewFly: ゼロショット空中視覚言語ナビゲーションのための意味論的視点ゴール計画](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-viewfly-semantic-viewpoint-goal-planning) |
 | 2026-12-20 | zero shot | [ARStereo: 非ランバート面に対応するゼロショット・ステレオマッチングのための単眼幾何学的事前情報の再考](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-arstereo-rethinking-monocular-geometry-p) |
 | 2026-12-20 | zero shot | [RestoreAnyone: ゼロショットの同一性適応による参照ガイド型顔動画復元](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-restoreanyone-reference-guided-face-vide) |
