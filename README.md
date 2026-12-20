@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | kernel density estimation | [空中戦闘プラットフォーム向け戦術的脅威回避システム：確率的脅威マップと飛行力学を組み込んだ深層強化学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-tactical-threat-avoidance-system-for-aer) |
 | 2026-12-20 | kernel density estimation | [シャノンエントロピーの非パラメトリック推定における有限標本指数タイルティング修正](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-a-finite-sample-exponential-tilting-modi) |
 | 2026-12-20 | kernel density estimation | [カーネル密度推定とガウスコピュラ法を用いた電気自動車の充電パターンの確率論的モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-stochastic-modelling-of-electric-vehicle) |
 | 2026-12-19 | Multi Camera Tracking | [効率的な複数物体追跡に向けた外観特徴量の学習ベースの適応的利用](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-learning-based-adaptive-use-of-appearanc) |
