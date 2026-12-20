@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | kernel density estimation | [有害廃棄物処理場への近接性やPM2.5曝露が治療抵抗性炎症性腸疾患（DTT-IBD）に与える影響の地理空間解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-109-geospatial-analysis-of-environmental) |
 | 2026-12-20 | kernel density estimation | [ハイパーグラフ事前制約付き代理モデルに基づく海底クランプコネクタの信頼性評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-reliability-assessment-of-a-subsea-clamp) |
 | 2026-12-20 | kernel density estimation | [浙江省沿岸の繁殖期におけるオオアジサシの海上活動の空間パターンとその影響要因](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-spatial-patterns-of-at-sea-activity-of-c) |
 | 2026-12-20 | kernel density estimation | [離散製造における造船所圧縮空気システムの最適スケジューリングに向けた確率モデリングと教師あり学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-probabilistic-modelling-and-supervised-l) |
