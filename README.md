@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | kernel density estimation | [浙江省沿岸の繁殖期におけるオオアジサシの海上活動の空間パターンとその影響要因](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-spatial-patterns-of-at-sea-activity-of-c) |
 | 2026-12-20 | kernel density estimation | [離散製造における造船所圧縮空気システムの最適スケジューリングに向けた確率モデリングと教師あり学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-probabilistic-modelling-and-supervised-l) |
 | 2026-12-20 | kernel density estimation | [中国における省レベルの医療サービス効率と空間的波及効果の評価：2009年から2021年のパネルデータ分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-evaluating-provincial-healthcare-service) |
 | 2026-12-20 | kernel density estimation | [最小間隔の中点とその最頻値推定への応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-minimum-spacing-midpoints-and-their-appl) |
