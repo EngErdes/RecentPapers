@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | zero shot | [INVAR：ゼロショットでのシミュレーションから現実への移行を可能にするランダム化不変な視覚表現](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-invar-randomization-invariant-visual-rep) |
 | 2026-12-20 | zero shot | [関連付け・照合・伝搬：学習不要なゼロショット・ハイパースペクトル分類のための全波長ガイド](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-associate-match-and-propagate-full-spect) |
 | 2026-12-20 | zero shot | [一般化ゼロショット故障診断に向けた条件付き拡散シュレディンガーブリッジによる決定境界の精緻化](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-conditional-diffusion-schr-dinger-bridge) |
 | 2026-12-20 | zero shot | [SAFARI：ゼロショット物体ナビゲーションのための機能領域に着目した標的適応型探索](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-safari-target-adaptive-search-over-funct) |
