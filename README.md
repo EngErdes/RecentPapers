@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-20 | kernel density estimation | [カーネル密度推定とガウスコピュラ法を用いた電気自動車の充電パターンの確率論的モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261220-stochastic-modelling-of-electric-vehicle) |
 | 2026-12-19 | Multi Camera Tracking | [効率的な複数物体追跡に向けた外観特徴量の学習ベースの適応的利用](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-learning-based-adaptive-use-of-appearanc) |
 | 2026-12-19 | Multi Camera Tracking | [エッジにおける幾何学的ゲートを用いた選択的キュレーション：スマート道路インフラ調査のための展開型マルチカメラパイプライン](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-geometry-gated-selective-curation-at-the) |
 | 2026-12-19 | Multi Camera Tracking | [ビジョンベースの太陽光発電監視と制御のためのマルチモード最適カメラ配置フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261219-a-multi-mode-optimal-camera-placement-fr) |
