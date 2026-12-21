@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-21 | manifold learning | [RIS支援型D2Dセルラーネットワークにおけるロバストな共同最適化のためのカスケード多様体メタ学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-cascaded-manifold-meta-learning-for-robu) |
 | 2026-12-21 | manifold learning | [GB誘導型SUDE：大規模高次元クラスタリングのための粒子ボール・ランドマーク圧縮](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-gb-guided-sude-granular-ball-landmark-co) |
 | 2026-12-21 | SMOTE | [ネットワーク侵入検知のためのDense-LSTMハイブリッド深層学習フレームワーク：データセットを跨いだ評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-a-hybrid-dense-lstm-deep-learning-framew) |
 | 2026-12-21 | SMOTE | [不均衡な侵入検知データセットにおけるオーバーサンプリング手法の領域ベース分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-region-based-analysis-of-oversampling-te) |
