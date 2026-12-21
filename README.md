@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-21 | kalman filter  "anomaly ... | [太陽光発電群の劣化監視に向けた物理知識導入型GNNとファジィ異常解釈による教師なし学習手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-unsupervised-physics-informed-gnn-with-f) |
 | 2026-12-21 | Markov random"  ﬁelds | [分数冪IQP回路の威力](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-the-power-of-fractional-iqp-circuits) |
 | 2026-12-21 | sparse coding | [フルカラー視覚フロントエンドにおける色符号化とニューロモーフィック演算の統合](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-integrated-color-encoding-and-neuromorph) |
 | 2026-12-21 | sparse coding | [適応的測地線相関スパース融合を用いた電磁アコースティック・エミッション技術による動的レール損傷検出](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-adaptive-geodesic-correlation-sparse-fus) |
