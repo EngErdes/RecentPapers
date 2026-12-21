@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-21 | Open-Vocabulary Object ... | [高解像度リモートセンシング画像の安全な配信のためのリスク適応型プライバシー保護](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-risk-adaptive-privacy-protection-for-sec) |
 | 2026-12-21 | Open-Vocabulary Object ... | [農業環境におけるYOLOEオープン語彙キウイフルーツ検出のための意味的プロンプト解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-semantic-prompt-analysis-for-yoloe-open) |
 | 2026-12-21 | rcpsp | [WhyUnsat：実用的な充足不能性説明ツール](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-whyunsat-a-practical-explanation-tool) |
 | 2026-12-21 | kalman filter  "anomaly ... | [自動車シャシー開発のための生成人工知能：設計・制御・評価に関する系統的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-a-systematic-review-of-generative-artifi) |
