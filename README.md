@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-21 | SMOTE | [不均衡な肺がんデータにおけるデータ漏洩を考慮したSMOTE、分類閾値、および確率較正の評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-leakage-aware-evaluating-smote-classific) |
 | 2026-12-21 | SMOTE | [少数派攻撃の検出精度を向上させるSMOTE統合型侵入検知システム](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-smote-integrated-intrusion-detection-sys) |
 | 2026-12-21 | SMOTE | [ディープラーニングとKolmogorov-Arnold Networksを用いた、動的SMOTEによるビットコインとイーサリアムの不正検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-dynamic-smote-based-oversampling-for-bit) |
 | 2026-12-21 | SMOTE | [SMOTEと情報利得を活用したナイーブベイズによる政府予算政策の感情分析の最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-optimizing-sentiment-analysis-of-governm) |
