@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-21 | SMOTE | [複合的な合成プールからの境界誘導型サンプル選択による不均衡分類](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-boundary-guided-sample-selection-from-a) |
 | 2026-12-21 | SMOTE | [学術データに基づいたKNNによる学生の卒業分類](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-klasifikasi-kelulusan-mahasiswa-dengan-k) |
 | 2026-12-21 | SMOTE | [Love and Deepspaceのレビュー感情分析：SVM、LightGBM、XGBoost、SMOTE、SHAPを用いた解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-analisis-sentimen-ulasan-love-and-deepsp) |
 | 2026-12-21 | SMOTE | [階層型XGBoostと各層SMOTEを用いたIoT侵入検知とSHAPによる説明性](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-three-tier-hierarchical-xgboost-for-iot) |
