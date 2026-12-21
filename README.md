@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-21 | rcpsp | [WhyUnsat：実用的な充足不能性説明ツール](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-whyunsat-a-practical-explanation-tool) |
 | 2026-12-21 | kalman filter  "anomaly ... | [自動車シャシー開発のための生成人工知能：設計・制御・評価に関する系統的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-a-systematic-review-of-generative-artifi) |
 | 2026-12-21 | kalman filter  "anomaly ... | [太陽光発電群の劣化監視に向けた物理知識導入型GNNとファジィ異常解釈による教師なし学習手法](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-unsupervised-physics-informed-gnn-with-f) |
 | 2026-12-21 | Markov random"  ﬁelds | [分数冪IQP回路の威力](https://github.com/EngErdes/RecentPapers/tree/paper/20261221-the-power-of-fractional-iqp-circuits) |
