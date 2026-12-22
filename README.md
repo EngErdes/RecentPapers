@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-22 | independent component ... | [脳波計を用いたデータビデオにおける視聴者エンゲージメントの測定](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-measuring-viewer-engagement-in-data-vide) |
 | 2026-12-22 | independent component ... | [MotifMiner：アルツハイマー病と前頭側頭型認知症における追跡可能な局所的脳波特性評価の回顧的予備研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-motifminer-a-retrospective-pilot-study-o) |
 | 2026-12-22 | independent component ... | [脳コンピュータ音楽インターフェースのための脳波に基づくリズム想起の解読](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-eeg-based-decoding-of-rhythm-imagery-for) |
 | 2026-12-22 | independent component ... | [原発性進行性失語における言語特有の脳ネットワーク構造が脳と行動の関係に及ぼす影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-language-specific-brain-network-architec) |
