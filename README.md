@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-22 | rcpsp | [スマートシティ運用における時変マルチモード・プロジェクトスケジューリングのための異種グラフ強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-heterogeneous-graph-reinforcement-learni) |
 | 2026-12-22 | rcpsp | [長期的および短期的決定を統合した堅牢な民間航空機整備リソース配分](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-robust-civil-aircraft-maintenance-resour) |
 | 2026-12-22 | rcpsp | [航空機組立ワークショップにおける多目的スケジューリングのためのクラウド・フォグ・エッジ連携デジタルツイン](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-cloud-fog-edge-collaborative-digital-twi) |
 | 2026-12-22 | rcpsp | [グラフニューラルネットワークを用いたリソース制約付きプロジェクトスケジューリング問題のアルゴリズム選択](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-algorithm-selection-with-graph-neural-ne) |
