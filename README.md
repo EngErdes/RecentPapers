@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-22 | independent component ... | [脳コンピュータ音楽インターフェースのための脳波に基づくリズム想起の解読](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-eeg-based-decoding-of-rhythm-imagery-for) |
 | 2026-12-22 | independent component ... | [原発性進行性失語における言語特有の脳ネットワーク構造が脳と行動の関係に及ぼす影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-language-specific-brain-network-architec) |
 | 2026-12-22 | independent component ... | [アルツハイマー病における感情への気づきの欠如にはサリエンス・ネットワークの機能不全が関与している](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-salience-network-dysfunction-contributes) |
 | 2026-12-22 | independent component ... | [ネットワーク切断を超えて：軽度行動障害における行動調節不全の動的メカニズムの解明](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-beyond-network-disconnection-unveiling-a) |
