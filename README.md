@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-22 | bayesian network | [メモリクリニック受診者におけるSCDplusの特徴、APOE4保有状況、およびアミロイド状態のベイジアンネットワークモデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-bayesian-network-modelling-of-scdplus-fe) |
 | 2026-12-22 | bayesian network | [中等症から重症のクローン病における生物学的製剤の有効性と安全性の比較：システマティックレビューおよびベイズ流ネットワークメタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-comparative-efficacy-and-safety-of-biolo) |
 | 2026-12-22 | bayesian network | [多疾患併存患者に対する効果的な自己管理介入構成要素の特定：ランダム化比較試験の系統的レビューおよびベイズ・ネットワーク・メタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-identifying-effective-self-management-in) |
 | 2026-12-22 | rcpsp | [スマートシティ運用における時変マルチモード・プロジェクトスケジューリングのための異種グラフ強化学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-heterogeneous-graph-reinforcement-learni) |
