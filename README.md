@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-22 | rcpsp | [航空機組立ワークショップにおける多目的スケジューリングのためのクラウド・フォグ・エッジ連携デジタルツイン](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-cloud-fog-edge-collaborative-digital-twi) |
 | 2026-12-22 | rcpsp | [グラフニューラルネットワークを用いたリソース制約付きプロジェクトスケジューリング問題のアルゴリズム選択](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-algorithm-selection-with-graph-neural-ne) |
 | 2026-12-22 | independent component ... | [脳波計を用いたデータビデオにおける視聴者エンゲージメントの測定](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-measuring-viewer-engagement-in-data-vide) |
 | 2026-12-22 | independent component ... | [MotifMiner：アルツハイマー病と前頭側頭型認知症における追跡可能な局所的脳波特性評価の回顧的予備研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-motifminer-a-retrospective-pilot-study-o) |
