@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | SMOTE | [合成少数派オーバーサンプリング技術を用いた決定木アルゴリズムの性能向上（ケーススタディ：学生の中退データ）](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-improving-the-performance-of-the-decisio) |
 | 2026-12-23 | SMOTE | [銀行顧客の離脱予測：機械学習アルゴリズムの比較、特徴量エンジニアリング、SMOTE、および閾値最適化による分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-churn-perbankan-menggunakan-perbandingan) |
 | 2026-12-23 | Markov random"  ﬁelds | [画像セグメンテーションの高度なアプローチ：古典的手法から深層学習まで](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-advanced-approaches-in-image-segmentatio) |
 | 2026-12-23 | Markov random"  ﬁelds | [画像セグメンテーションと電子カルテ：画像を臨床データへと変換する技術](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-image-segmentation-and-the-electronic-he) |
