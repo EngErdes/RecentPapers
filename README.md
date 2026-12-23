@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | bayesian network | [持続性、再発性、または転移性子宮頸がんの一次治療における免疫チェックポイント阻害薬と抗血管新生薬の寄与：16のランダム化比較試験のベイズ・ネットワークメタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-checkpoint-inhibitor-and-anti-angiogenic) |
 | 2026-12-22 | bayesian network | [敗血症リスク層別化における意味的・認識的ギャップの解消：テスト時の不確実性に基づく経路制御を行うAdaRouteニューロ・シンボリック動的ベイズネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-bridging-the-semantic-and-epistemic-gaps) |
 | 2026-12-22 | bayesian network | [アルツハイマー病におけるアミロイド、タウ、神経変性の発生と伝播の性差：ベイズネットワークモデルを用いた解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-sex-differences-in-seeding-and-propagati) |
 | 2026-12-22 | bayesian network | [メモリクリニック受診者におけるSCDplusの特徴、APOE4保有状況、およびアミロイド状態のベイジアンネットワークモデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261222-bayesian-network-modelling-of-scdplus-fe) |
