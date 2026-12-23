@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | bayesian network | [データ駆動型ベイジアンネットワークを用いた船舶全損事故のモデリング：海難事故の分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-modelling-total-loss-of-ships-using-data) |
 | 2026-12-23 | bayesian network | [一般化エントロピーに基づく相互情報量とベイズネットワークを用いた株式・為替・金市場の相互依存関係の調査](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-investigating-the-mutual-information-con) |
 | 2026-12-23 | bayesian network | [POLARISに基づく物理的事前情報と動的ベイジアンネットワークの統合による北極海航行リスク評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-integrating-polaris-based-physical-prior) |
 | 2026-12-23 | bayesian network | [持続性、再発性、または転移性子宮頸がんの一次治療における免疫チェックポイント阻害薬と抗血管新生薬の寄与：16のランダム化比較試験のベイズ・ネットワークメタ解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-checkpoint-inhibitor-and-anti-angiogenic) |
