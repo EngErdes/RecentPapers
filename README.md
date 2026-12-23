@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | SMOTE | [産業IoTシステムにおける異常検知のためのデータ拡張手法の比較分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-comparative-analysis-of-data-augmentatio) |
 | 2026-12-23 | SMOTE | [深刻な不均衡データ下での企業倒産予測：機械学習モデルの比較と財務リスク信号の解釈](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-corporate-bankruptcy-prediction-under-se) |
 | 2026-12-23 | SMOTE | [流動性および金利リスク報告における異常検知のための不均衡学習のクロスシナリオ適用性](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-cross-scenario-applicability-of-imbalanc) |
 | 2026-12-23 | SMOTE | [合成少数派オーバーサンプリング技術を用いた決定木アルゴリズムの性能向上（ケーススタディ：学生の中退データ）](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-improving-the-performance-of-the-decisio) |
