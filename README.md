@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | SMOTE | [NLPによる特徴抽出とハイブリッドSMOTE+GAN過学習を用いた内部脅威検知の向上](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-enhancing-insider-threat-detection-using) |
 | 2026-12-23 | SMOTE | [金融取引におけるクレジットカード不正利用検知のためのハイブリッドで解釈可能なフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-a-hybrid-and-interpretable-framework-for) |
 | 2026-12-23 | SMOTE | [産業IoTシステムにおける異常検知のためのデータ拡張手法の比較分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-comparative-analysis-of-data-augmentatio) |
 | 2026-12-23 | SMOTE | [深刻な不均衡データ下での企業倒産予測：機械学習モデルの比較と財務リスク信号の解釈](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-corporate-bankruptcy-prediction-under-se) |
