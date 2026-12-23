@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | Markov random"  ﬁelds | [画像セグメンテーションの高度なアプローチ：古典的手法から深層学習まで](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-advanced-approaches-in-image-segmentatio) |
 | 2026-12-23 | Markov random"  ﬁelds | [画像セグメンテーションと電子カルテ：画像を臨床データへと変換する技術](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-image-segmentation-and-the-electronic-he) |
 | 2026-12-23 | Markov random"  ﬁelds | [動的ラグ因子分析を用いた漁業時系列における同時・ラグ相関の推定](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-dynamic-lagged-factor-analysis-to-estima) |
 | 2026-12-23 | Markov random"  ﬁelds | [少数のラベルによる構造化表現の学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-learning-structured-representations-with) |
