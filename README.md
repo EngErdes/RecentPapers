@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | Markov random"  ﬁelds | [マルコフ確率場のシャノン緊密性](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-shannon-tightness-of-markov-random-field) |
 | 2026-12-23 | kalman filter  "anomaly ... | [臓器輸送用バイオ冷蔵庫における温度センシング技術](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-temperature-sensing-in-organ-transport-b) |
 | 2026-12-23 | bayesian network | [ベイジアン・ネットワークを用いたスパムメール検出](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-spam-email-detection-using-bayesian-beli) |
 | 2026-12-23 | bayesian network | [データ駆動型ベイジアンネットワークを用いた船舶全損事故のモデリング：海難事故の分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-modelling-total-loss-of-ships-using-data) |
