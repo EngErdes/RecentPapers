@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-23 | Markov random"  ﬁelds | [少数のラベルによる構造化表現の学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-learning-structured-representations-with) |
 | 2026-12-23 | Markov random"  ﬁelds | [マシンビジョンとギブスサンプリングに基づく工具摩耗画像のマルチ領域セグメンテーションアルゴリズム](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-a-multi-region-segmentation-algorithm-fo) |
 | 2026-12-23 | Markov random"  ﬁelds | [マルコフ確率場のシャノン緊密性](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-shannon-tightness-of-markov-random-field) |
 | 2026-12-23 | kalman filter  "anomaly ... | [臓器輸送用バイオ冷蔵庫における温度センシング技術](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-temperature-sensing-in-organ-transport-b) |
