@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-24 | kalman filter | [拡張カルマンフィルタ（EKF）を用いた動的状態推定と特徴点統合](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-marina-magnabosco) |
 | 2026-12-24 | kalman filter | [AIを活用したリアルタイム心血管健康モニタリングのための知的心臓観測システム](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-intelligent-cardiac-observation-system-b) |
 | 2026-12-24 | kalman filter | [屋内環境における自動攻撃行動検知システム](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-automatic-aggressive-behavior-detection) |
 | 2026-12-24 | kalman filter | [フラクショナルオーダー・メモリスタを用いたLiFePO4電池の電気・熱・ヒステリシス多重物理量結合モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-electro-thermal-hysteresis-multi-physics) |
