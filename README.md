@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-24 | optimization | [散布補間ベースのハイブリッドJAYA-粒子群最適化アルゴリズムを用いた広帯域5Gマイクロストリップパッチアンテナの設計と最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-wideband-5g-microstrip-patch-antenna-des) |
 | 2026-12-24 | optimization | [回転ミル用ライナー：構造最適化、摩耗メカニズム、およびシミュレーション手法の包括的レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-mill-liners-in-tumbling-mills-a-review-o) |
 | 2026-12-24 | kalman filter | [フィードバックチャネルと適応型MIMO符号化変調に関する研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-tesi-doctoral-feedback-channel-and-adapt) |
 | 2026-12-24 | kalman filter | [残差補正を用いたリファレンス制約下でのバッテリー許容出力（SOP）推定のキャリブレーション](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-calibration-under-reference-constraints) |
