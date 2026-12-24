@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-24 | optimization | [青蔵高原におけるガリ密度モデリングのための統合型最適化戦略：ケーススタディ](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-an-integrated-optimization-strategy-for) |
 | 2026-12-24 | optimization | [軌道レベルの方策最適化による構造化された脳波-言語推論の促進](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-incentivizing-structured-eeg-language-re) |
 | 2026-12-24 | optimization | [E値を用いた頑健最適化のためのエビデンス駆動型曖昧さ集合](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-evidence-driven-ambiguity-sets-for-robus) |
 | 2026-12-24 | optimization | [散布補間ベースのハイブリッドJAYA-粒子群最適化アルゴリズムを用いた広帯域5Gマイクロストリップパッチアンテナの設計と最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-wideband-5g-microstrip-patch-antenna-des) |
