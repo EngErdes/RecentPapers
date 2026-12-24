@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-24 | kalman filter | [ZigBeeプロトコルにおけるRSSI平滑化のためのカルマンフィルタの実装](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-implementation-of-kalman-filter-for-smoo) |
 | 2026-12-24 | bayesian network | [異種BIM環境における知識グラフ駆動型の自動ベイズ快適性評価フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-a-knowledge-graph-driven-frame-work-for) |
 | 2026-12-24 | bayesian network | [退学予兆の入学時早期警戒のための解釈可能なベイジアンネットワーク：較正、構造的安定性、およびプログラム間転用](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-an-interpretable-bayesian-network-for-en) |
 | 2026-12-23 | SMOTE | [NLPによる特徴抽出とハイブリッドSMOTE+GAN過学習を用いた内部脅威検知の向上](https://github.com/EngErdes/RecentPapers/tree/paper/20261223-enhancing-insider-threat-detection-using) |
