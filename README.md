@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-25 | Bayesian hierarchical ... | [順序尺度を用いた調査データの空間小地域モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-spatial-small-area-modeling-of-ordinal-s) |
 | 2026-12-25 | Bayesian hierarchical ... | [火線予測におけるベイズ物理学情報ニューラルネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-bayesian-physics-informed-neural-network) |
 | 2026-12-25 | Bayesian hierarchical ... | [BIPOD: 患者由来オルガノイドデータを統合したベイズ流バスケット試験デザイン](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-bipod-a-bayesian-basket-trial-incorporat) |
 | 2026-12-25 | Bayesian hierarchical ... | [イラクの将来人口推計におけるベイズ階層モデルの活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-using-bayesian-hierarchical-models-in-po) |
