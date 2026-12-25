@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-25 | Bayesian hierarchical ... | [イラクの将来人口推計におけるベイズ階層モデルの活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-using-bayesian-hierarchical-models-in-po) |
 | 2026-12-25 | Bayesian hierarchical ... | [フィンテック、金融包摂、および持続可能な開発：国別のベイズ階層モデルによる分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-fintech-financial-inclusion-and-sustaina) |
 | 2026-12-24 | optimization | [行動選択意図に基づいたRo-Roフェリー航路運用の最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-optimization-of-ro-ro-ferry-route-operat) |
 | 2026-12-24 | optimization | [建設工程管理における資金調達コストとリソース変動の優先順位に基づく最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261224-priority-driven-optimization-of-financin) |
