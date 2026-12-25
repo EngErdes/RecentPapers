@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-25 | Bayesian hierarchical ... | [実験データと計量経済学の歴史的変遷](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-experimental-data-and-econometrics) |
 | 2026-12-25 | Bayesian hierarchical ... | [ケア現場に応じたフレイルスクリーニングのトレードオフ：ベイズ・ネットワーク・メタ解析による検討](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-trade-offs-in-frailty-screening-across-c) |
 | 2026-12-25 | Bayesian hierarchical ... | [関節リウマチに伴う非結核性抗酸菌症患者の死亡率と治療戦略：単一施設コホートと大規模データベースの統合解析](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-mortality-and-treatment-strategies-in-rh) |
 | 2026-12-25 | Bayesian hierarchical ... | [順序尺度を用いた調査データの空間小地域モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-spatial-small-area-modeling-of-ordinal-s) |
