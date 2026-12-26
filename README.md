@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-26 | anomaly detection | [脳疾患評価のための構造的・機能的MRI融合によるマルチモーダル教師なし異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-multimodal-unsupervised-anomaly-detectio) |
 | 2026-12-26 | anomaly detection | [Positive-Unlabeled学習を用いた時系列異常検知のための時間表現学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-temporal-representation-learning-with-po) |
 | 2026-12-26 | kalman filter  "anomaly ... | [3自由度ヘリコプターモデルにおけるファジィ適応カルマンフィルタを用いた異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-anomaly-detection-with-fuzzy-adaptive-ka) |
 | 2026-12-26 | rcpsp | [深層Qネットワーク（DQN）を用いたリソース制約付きプロジェクトスケジューリング問題（RCPSP）の解決](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-using-deep-q-network-for-solving-resourc) |
