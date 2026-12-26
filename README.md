@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-26 | gaussian process | [ガウス過程回帰を用いた適応的サンプリングと表面復元のためのドロネーメッシュ最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-gaussian-process-regression-guided-delau) |
 | 2026-12-26 | gaussian process | [ガウス過程擬似ラベルで強化した逐次型物理情報ニューラルネットワークによる、スパースデータからの音響および非定常流場の再構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-gaussian-process-pseudo-label-enhanced-s) |
 | 2026-12-26 | anomaly detection | [FlowMoG：統合産業用異常検知に向けた正規化流の精密な尤度校正](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-flowmog-fine-scale-likelihood-calibratio) |
 | 2026-12-26 | anomaly detection | [再帰型オートエンコーダを用いたV2X異常検知における送信者認識型時系列モデリングの影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-the-impact-of-sender-aware-temporal-mode) |
