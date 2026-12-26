@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-26 | anomaly detection | [物理ガイド型残差と運動学的セグメント埋め込みアテンションを用いた教師なしロボット異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-unsupervised-robot-anomaly-detection-via) |
 | 2026-12-26 | anomaly detection | [I-BADAS：多様な物流設定における複数異常が混在する異常検知のためのマルチモーダルデータセット](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-i-badas-a-multimodal-dataset-for-anomaly) |
 | 2026-12-26 | anomaly detection | [共有プロンプトプール学習と適応型スケールクロスアテンションによるゼロショット異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-a-shared-prompt-pool-learning-with-adapt) |
 | 2026-12-26 | anomaly detection | [PSGDNet: ハイパースペクトル異常検知のための段階的分光誘導型グローバル・ローカル方向認識ネットワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-psgdnet-a-progressive-spectral-guided-gl) |
