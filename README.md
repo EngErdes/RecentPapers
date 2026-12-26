@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-26 | anomaly detection | [LiteDAFlow：工業用異常検知に向けたクロススケール融合による軽量デュアルアテンション正規化流](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-litedaflow-lightweight-dual-attention-no) |
 | 2026-12-26 | anomaly detection | [角度とノルムの相補的モデリングによる汎用的工業異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-generalist-industrial-anomaly-detection) |
 | 2026-12-26 | anomaly detection | [脳疾患評価のための構造的・機能的MRI融合によるマルチモーダル教師なし異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-multimodal-unsupervised-anomaly-detectio) |
 | 2026-12-26 | anomaly detection | [Positive-Unlabeled学習を用いた時系列異常検知のための時間表現学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-temporal-representation-learning-with-po) |
