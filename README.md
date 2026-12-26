@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-26 | kalman filter  "anomaly ... | [3自由度ヘリコプターモデルにおけるファジィ適応カルマンフィルタを用いた異常検知](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-anomaly-detection-with-fuzzy-adaptive-ka) |
 | 2026-12-26 | rcpsp | [深層Qネットワーク（DQN）を用いたリソース制約付きプロジェクトスケジューリング問題（RCPSP）の解決](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-using-deep-q-network-for-solving-resourc) |
 | 2026-12-25 | Markov random"  ﬁelds | [生成トランスフォーマーを用いた高解像度画像合成のための意味的一貫性モデリング](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-semantic-consistency-modeling-for-high-r) |
 | 2026-12-25 | Markov random"  ﬁelds | [乗り換えるべきか？マルコフ確率場における空間的モンティ・ホール問題](https://github.com/EngErdes/RecentPapers/tree/paper/20261225-should-you-switch-the-spatial-monty-hall) |
