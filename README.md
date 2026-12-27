@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-27 | manifold learning | [IoTネットワーク多様体異常に対するプロトコル対応幾何学的矛盾分析フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261227-protocol-aware-geometric-inconsistency-a) |
 | 2026-12-26 | gaussian process | [ガウス過程を事前分布に用いた射手座A*のカー計量に対するベイズ統計的検証](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-a-bayesian-test-of-the-kerr-metric-of-sg) |
 | 2026-12-26 | gaussian process | [合成衛星観測を用いた排出量定量化と不確実性推定のための発散に基づくガウス過程フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-a-divergence-based-gaussian-process-fram) |
 | 2026-12-26 | gaussian process | [ガウス過程回帰を用いた適応的サンプリングと表面復元のためのドロネーメッシュ最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-gaussian-process-regression-guided-delau) |
