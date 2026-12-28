@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | SMOTE | [ペルー国家研究者登録簿における研究継続性のための説明可能な機械学習：コホート間汎化の検討](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-explainable-machine-learning-for-researc) |
 | 2026-12-28 | SMOTE | [良すぎる結果は本当か？心臓病予測における群知能型特徴選択のリーク監査](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-too-good-to-be-true-leakage-audit-of-swa) |
 | 2026-12-28 | SMOTE | [IndoBERTを用いたTikTokコメントの観点別感情分析によるZ世代の従業員価値提案（EVP）の可視化](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-mapping-employee-value-proposition-among) |
 | 2026-12-28 | SMOTE | [SMOTE法を用いたクラス不均衡補正下における子宮頸がんリスクスクリーニングのためのアンサンブル学習と古典的機械学習分類器の比較評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-comparative-assessment-of-ensemble-and-c) |
