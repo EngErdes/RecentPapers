@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | Open-Vocabulary Object ... | [手袋着用評価のためのポーズ誘導・競合回避型融合手法：肌とオープン・ボキャブラリによる手袋情報の活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-pose-guided-conflict-aware-fusion-of-ski) |
 | 2026-12-28 | Open-Vocabulary Object ... | [列車運転台映像の自動分析に向けたオープンボキャブラリ物体検出とHuman-in-the-Loop疑似ラベル生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-open-vocabulary-object-detection-and-hum) |
 | 2026-12-28 | SMOTE | [AI駆動型サプライチェーン・リスク管理と混乱予測のためのフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-an-ai-driven-framework-for-supply-chain) |
 | 2026-12-28 | SMOTE | [多言語における女性蔑視表現の特定：2段階のクラス均衡型ハイブリッド深層学習フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-multilingual-misogynistic-language-ident) |
