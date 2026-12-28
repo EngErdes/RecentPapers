@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | Open-Vocabulary Object ... | [VEGR-Net: 指示指向型リモートセンシング物体認識のための視覚的証拠誘導型推論フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-vegr-net-a-visual-evidence-guided-reason) |
 | 2026-12-28 | Open-Vocabulary Object ... | [手袋着用評価のためのポーズ誘導・競合回避型融合手法：肌とオープン・ボキャブラリによる手袋情報の活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-pose-guided-conflict-aware-fusion-of-ski) |
 | 2026-12-28 | Open-Vocabulary Object ... | [列車運転台映像の自動分析に向けたオープンボキャブラリ物体検出とHuman-in-the-Loop疑似ラベル生成](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-open-vocabulary-object-detection-and-hum) |
 | 2026-12-28 | SMOTE | [AI駆動型サプライチェーン・リスク管理と混乱予測のためのフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-an-ai-driven-framework-for-supply-chain) |
