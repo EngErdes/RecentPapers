@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | VRP | [緊急事態発生時におけるロジスティクスおよび人道支援フロー管理の効果的モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-favqulodda-vaziyatlar-zonasida-logistika) |
 | 2026-12-27 | manifold learning | [可逆ニューラルネットワークを用いた説明可能な故障診断：右多様体に基づく解決策](https://github.com/EngErdes/RecentPapers/tree/paper/20261227-explainable-fault-diagnosis-using-invert) |
 | 2026-12-27 | manifold learning | [IoTネットワーク多様体異常に対するプロトコル対応幾何学的矛盾分析フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261227-protocol-aware-geometric-inconsistency-a) |
 | 2026-12-26 | gaussian process | [ガウス過程を事前分布に用いた射手座A*のカー計量に対するベイズ統計的検証](https://github.com/EngErdes/RecentPapers/tree/paper/20261226-a-bayesian-test-of-the-kerr-metric-of-sg) |
