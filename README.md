@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | Secure Computing | [スマートホーム侵入検知に向けたネットワークトラフィックからのルール違反デバイス活動の推論](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-inferring-rule-violating-device-activiti) |
 | 2026-12-28 | Secure Computing | [時空間同期のためのペイロードフリー・パイロットを用いた役割分離型ビデオ電子透かし](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-role-decoupled-video-watermarking-with-p) |
 | 2026-12-28 | Secure Computing | [USSMF: マルチモーダル・ディープフェイク検出のための統一時空間セマンティック・モデリング・フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-ussmf-a-unified-spatiotemporal-semantic) |
 | 2026-12-28 | Secure Computing | [ナイジェリアの高等教育機関における安全なコンピュータ・ベースド・テスティングのためのCNN駆動型リアルタイム・マルチ生体認証](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-cnn-driven-real-time-multi-biometric-aut) |
