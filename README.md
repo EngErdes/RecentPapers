@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | SMOTE | [ソフトウェア不具合予測のための不均衡を考慮したスタッキングアンサンブル：パターン認識アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-imbalance-aware-stacking-ensemble-for-so) |
 | 2026-12-28 | SMOTE | [ギブラン氏の辞職に関するYouTubeコメントの感情分析におけるナイーブベイズとサポートベクトルマシンの比較](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-perbandingan-naive-bayes-dan-support-vec) |
 | 2026-12-28 | SMOTE | [ソフトウェアの欠陥予測と分類を自動化するAI駆動型フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-an-ai-driven-framework-for-automated-sof) |
 | 2026-12-28 | SMOTE | [階段状ダム群の調整下における長江上流域の浮遊砂濃度の衛星観測と時空間動態](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-satellite-based-retrieval-and-spatiotemp) |
