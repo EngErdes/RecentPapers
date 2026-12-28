@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | SMOTE | [IndoBERTを用いたTikTokコメントの観点別感情分析によるZ世代の従業員価値提案（EVP）の可視化](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-mapping-employee-value-proposition-among) |
 | 2026-12-28 | SMOTE | [SMOTE法を用いたクラス不均衡補正下における子宮頸がんリスクスクリーニングのためのアンサンブル学習と古典的機械学習分類器の比較評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-comparative-assessment-of-ensemble-and-c) |
 | 2026-12-28 | VRP | [タイのウボンラーチャターニー大学における電気キャンパス・トラムの道路網最適化と推定排出削減量](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-road-network-optimisation-and-estimated) |
 | 2026-12-28 | VRP | [緊急事態発生時におけるロジスティクスおよび人道支援フロー管理の効果的モデル](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-favqulodda-vaziyatlar-zonasida-logistika) |
