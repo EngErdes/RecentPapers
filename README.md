@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-28 | Secure Computing | [ナイジェリアの高等教育機関における安全なコンピュータ・ベースド・テスティングのためのCNN駆動型リアルタイム・マルチ生体認証](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-cnn-driven-real-time-multi-biometric-aut) |
 | 2026-12-28 | Open-Vocabulary Object ... | [オープンワールドにおけるロボット操作モデルの構築](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-building-robot-manipulation-models-in-an) |
 | 2026-12-28 | Open-Vocabulary Object ... | [VEGR-Net: 指示指向型リモートセンシング物体認識のための視覚的証拠誘導型推論フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-vegr-net-a-visual-evidence-guided-reason) |
 | 2026-12-28 | Open-Vocabulary Object ... | [手袋着用評価のためのポーズ誘導・競合回避型融合手法：肌とオープン・ボキャブラリによる手袋情報の活用](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-pose-guided-conflict-aware-fusion-of-ski) |
