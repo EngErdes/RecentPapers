@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-29 | Secure Computing | [ニアスペース長時間滞空機の協調制御技術とその応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-cooperative-control-technology-and-appli) |
 | 2026-12-29 | Secure Computing | [クラウドストレージ上のプライバシー保護オーディオ検索のためのAES-Paillierハイブリッド検索可能暗号フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-a-hybrid-aes-paillier-searchable-encrypt) |
 | 2026-12-29 | Secure Computing | [AIアシュアランス：AI、機密コンピューティング、安全なデータ公開のためのハードウェア強制型差分プライバシー](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-ai-assurance-hardware-enforced-different) |
 | 2026-12-29 | Secure Computing | [モデル非均質な連合学習におけるグローバル知識を強化した分類器単位のバックドア防御](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-classifier-wise-backdoor-defense-enhance) |
