@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-29 | Secure Computing | [モデル非均質な連合学習におけるグローバル知識を強化した分類器単位のバックドア防御](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-classifier-wise-backdoor-defense-enhance) |
 | 2026-12-29 | Secure Computing | [医療AIにおける説明可能性とセキュア計算基盤の統合](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-jana-nexus-journal-of-computer-science) |
 | 2026-12-29 | Secure Computing | [適応的な周波数領域の最適化による汎用的敵対的摂動の転移性の向上](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-improving-the-transferability-of-univers) |
 | 2026-12-28 | Secure Computing | [スマートホーム侵入検知に向けたネットワークトラフィックからのルール違反デバイス活動の推論](https://github.com/EngErdes/RecentPapers/tree/paper/20261228-inferring-rule-violating-device-activiti) |
