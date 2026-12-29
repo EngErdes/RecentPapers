@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-29 | affective computing | [AI駆動の個別最適化学習におけるアルゴリズムの責任：ジェスチャーと感情認識の倫理的影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-algorithmic-responsibility-in-ai-driven) |
 | 2026-12-29 | distributed deep learning ... | [モバイル・エージェンティックAIを実現する効率的かつ強靭な分散型機械学習：サーベイ](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-efficient-and-resilient-distributed-mach) |
 | 2026-12-29 | Secure Computing | [ニアスペース長時間滞空機の協調制御技術とその応用](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-cooperative-control-technology-and-appli) |
 | 2026-12-29 | Secure Computing | [クラウドストレージ上のプライバシー保護オーディオ検索のためのAES-Paillierハイブリッド検索可能暗号フレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20261229-a-hybrid-aes-paillier-searchable-encrypt) |
