@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-30 | ICA | [高位頸部内頸動脈瘤のハイブリッド治療後に生じたViabahnカバードステント再狭窄に対する、経頸動脈血流逆転システムを用いたバルーン補助下ステント内血栓除去術](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-balloon-assisted-intrastent-thrombectomy) |
 | 2026-12-30 | ICA | [急性脳損傷後の頭蓋内血行動態再構築の評価における頭蓋外頸動脈超音波検査の役割](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-role-of-extracranial-carotid-ultrasonogr) |
 | 2026-12-30 | ICA | [決済のデジタル化と金融包摂：ペルー・イカ州における非接触型カード利用の証拠](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-digitalization-of-payments-and-financial) |
 | 2026-12-30 | ICA | [論文等募集：2027年国際コミュニケーション学会（ICA）プレカンファレンス「障害、コミュニケーション、およびメディア」](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-cfp-ica-27-disability-communication-and) |
