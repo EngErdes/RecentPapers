@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-30 | ALS | [症状管理の先へ：神経炎症と進行性神経変性疾患へのアーユルヴェーダ的アプローチの探求](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-beyond-symptom-management-exploring-ayur) |
 | 2026-12-30 | ALS | [脳のメカニズム：ガソリンスタンド店員の鉛曝露とALS発症リスクの関連性](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-brain-mechanisms) |
 | 2026-12-30 | ALS | [混雑した交通ネットワークにおける経路推薦設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-route-recommendation-design-in-congested) |
 | 2026-12-30 | ALS | [1647-1648年バタヴィア城日誌：オランダ領東インド全体における動向の記録](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-1-indian-culture-2-books-3-dagh-register) |
