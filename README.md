@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-30 | ALS | [デュアン症候群の管理に関する再評価](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-a-reappraisal-of-the-management-of-duane) |
 | 2026-12-30 | ALS | [造語によるテキストの一貫性維持メカニズム：ドイツ語の語形成と文章構成の分析](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-zaichenko-ov) |
 | 2026-12-30 | ALS | [症状管理の先へ：神経炎症と進行性神経変性疾患へのアーユルヴェーダ的アプローチの探求](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-beyond-symptom-management-exploring-ayur) |
 | 2026-12-30 | ALS | [脳のメカニズム：ガソリンスタンド店員の鉛曝露とALS発症リスクの関連性](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-brain-mechanisms) |
