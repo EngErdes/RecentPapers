@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-30 | ALS | [混雑した交通ネットワークにおける経路推薦設計](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-route-recommendation-design-in-congested) |
 | 2026-12-30 | ALS | [1647-1648年バタヴィア城日誌：オランダ領東インド全体における動向の記録](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-1-indian-culture-2-books-3-dagh-register) |
 | 2026-12-30 | ALS | [筋萎縮性側索硬化症（ALS）患者における健康関連QOLと機能状態の決定要因：インド・オディシャ州の三次医療機関における横断研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-determinants-of-health-related-quality-o) |
 | 2026-12-30 | ALS | [筋萎縮性側索硬化症（ALS）における認知・行動障害の構造的解明](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-the-cognitive-behavioural-architecture-o) |
