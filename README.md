@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-30 | ICA | [決済のデジタル化と金融包摂：ペルー・イカ州における非接触型カード利用の証拠](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-digitalization-of-payments-and-financial) |
 | 2026-12-30 | ICA | [論文等募集：2027年国際コミュニケーション学会（ICA）プレカンファレンス「障害、コミュニケーション、およびメディア」](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-cfp-ica-27-disability-communication-and) |
 | 2026-12-30 | ALS | [カミャネツ＝ポディリスキー国立イヴァン・オギエンコ大学における統語的断片化の研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-nationale-ivan-ohijenko-universit-t-in-k) |
 | 2026-12-30 | ALS | [神経変性疾患におけるT細胞とミクログリアの相互作用におけるケモカインシグナル](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-chemokine-signaling-in-t-cell-microglia) |
