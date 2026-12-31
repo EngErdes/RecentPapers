@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | ALS | [タイ・マハサラカム県の救急救命士における作業姿勢と筋骨格系症状の関連](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-association-between-working-postures-and) |
 | 2026-12-31 | ALS | [神経変性疾患に関連する遺伝的変異の分子学的特徴：シークエンシング技術によるレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-molecular-characterization-of-genetic-va) |
 | 2026-12-31 | ALS | [神経変性疾患に対する鍼灸と中薬の併用療法の研究進展](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-research-progress-of-acupuncture-combine) |
 | 2026-12-31 | ALS | [MTO触媒における（多環）芳香族化合物の生成とその反応性・失活に果たす役割に関する理論的研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-theoretical-investigations-on-the-format) |
