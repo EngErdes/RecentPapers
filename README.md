@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | zero shot | [話者要因と文章要因が Zero-shot TTS 音声の印象に与える影響](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-zero-shot-tts) |
 | 2026-12-31 | zero shot | [LASER: Vision Transformerにおける残差編集を用いた層認識型選択的消去によるゼロショット・アンラーニング](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-laser-layer-aware-selective-erasure-via) |
 | 2026-12-31 | zero shot | [低リソース言語における大規模言語モデル（LLM）のゼロショット・テキスト生成の評価：エウェ語とハウサ語からの証拠](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-evaluating-large-language-model-llm-zero) |
 | 2026-12-31 | zero shot | [マルチモーダル・プロンプティングと視覚・言語統合によるゼロショット・ロボット操作](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-zero-shot-robotic-manipulation-via-multi) |
