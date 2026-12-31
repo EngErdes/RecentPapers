@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | zero shot | [ゼロショット洪水セグメンテーションにおける入力モダリティ、アーキテクチャ、およびSentinel-2ブランキングの影響：Sen1Floods11からエチオピアのアワッシュ川中流域への適用](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-input-modality-architecture-and-sentinel) |
 | 2026-12-31 | ALS | [抗ニューロファシン186抗体を伴う自己免疫性ノドパチー：稀な症例報告](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-autoimmune-nodopathy-with-anti-neurofasc) |
 | 2026-12-31 | ALS | [タイ・マハサラカム県の救急救命士における作業姿勢と筋骨格系症状の関連](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-association-between-working-postures-and) |
 | 2026-12-31 | ALS | [神経変性疾患に関連する遺伝的変異の分子学的特徴：シークエンシング技術によるレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-molecular-characterization-of-genetic-va) |
