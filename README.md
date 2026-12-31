@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | ALS | [魚類におけるALS阻害型除草剤の亜致死毒性：リムスルフロンの生態毒性データギャップの解明](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-sublethal-toxicity-of-als-inhibiting-her) |
 | 2026-12-31 | ALS | [筋萎縮性側索硬化症（ALS）における治療の可能性としてのビタミンD](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-vitamin-d-as-a-potential-therapy-in-amyo) |
 | 2026-12-31 | ALS | [筋萎縮性側索硬化症（ALS）の管理におけるエダラボンの使用に関する調査：ナラティブレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-investigating-edaravone-use-for-manageme) |
 | 2026-12-31 | ALS | [SOD1変異を伴う筋萎縮性側索硬化症（ALS）患者に対するトフェルセンの安全性と有効性：後方視的コホート研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-the-safety-and-efficacy-of-tofersen-in-t) |
