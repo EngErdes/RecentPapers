@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | zero shot | [低リソース言語における大規模言語モデル（LLM）のゼロショット・テキスト生成の評価：エウェ語とハウサ語からの証拠](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-evaluating-large-language-model-llm-zero) |
 | 2026-12-31 | zero shot | [マルチモーダル・プロンプティングと視覚・言語統合によるゼロショット・ロボット操作](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-zero-shot-robotic-manipulation-via-multi) |
 | 2026-12-31 | zero shot | [ゼロショットの聴取者から集団の評価者へ：XACLE 2027に向けた音声言語モデルの適応](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-from-zero-shot-listeners-to-group-judges) |
 | 2026-12-31 | zero shot | [FX-DRU: ゼロショット放射線画像処理のための合成モンテカルロ画像を用いた学習](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-fx-dru-learning-from-synthetic-monte-car) |
