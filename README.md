@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | ALS | [筋萎縮性側索硬化症（ALS）における治療の可能性としてのビタミンD](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-vitamin-d-as-a-potential-therapy-in-amyo) |
 | 2026-12-31 | ALS | [筋萎縮性側索硬化症（ALS）の管理におけるエダラボンの使用に関する調査：ナラティブレビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-investigating-edaravone-use-for-manageme) |
 | 2026-12-31 | ALS | [SOD1変異を伴う筋萎縮性側索硬化症（ALS）患者に対するトフェルセンの安全性と有効性：後方視的コホート研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-the-safety-and-efficacy-of-tofersen-in-t) |
 | 2026-12-30 | ICA | [高位頸部内頸動脈瘤のハイブリッド治療後に生じたViabahnカバードステント再狭窄に対する、経頸動脈血流逆転システムを用いたバルーン補助下ステント内血栓除去術](https://github.com/EngErdes/RecentPapers/tree/paper/20261230-balloon-assisted-intrastent-thrombectomy) |
