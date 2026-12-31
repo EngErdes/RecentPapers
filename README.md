@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2026-12-31 | ALS | [MTO触媒における（多環）芳香族化合物の生成とその反応性・失活に果たす役割に関する理論的研究](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-theoretical-investigations-on-the-format) |
 | 2026-12-31 | ALS | [人工知能を用いたALS患者のための移動支援システム](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-locomotion-system-for-als-patients-using) |
 | 2026-12-31 | ALS | [魚類におけるALS阻害型除草剤の亜致死毒性：リムスルフロンの生態毒性データギャップの解明](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-sublethal-toxicity-of-als-inhibiting-her) |
 | 2026-12-31 | ALS | [筋萎縮性側索硬化症（ALS）における治療の可能性としてのビタミンD](https://github.com/EngErdes/RecentPapers/tree/paper/20261231-vitamin-d-as-a-potential-therapy-in-amyo) |
