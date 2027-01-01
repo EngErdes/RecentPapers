@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | logistics | [プラットフォーム物流の実現とESG情報の信頼性：サプライチェーン・レジリエンスの視点](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-platform-logistics-enablement-and-esg-in) |
 | 2027-01-01 | logistics | [都市固形廃棄物の有機成分からのメタン：前処理、変換経路、物流に関する技術・環境統合レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-methane-from-the-organic-fraction-of-mun) |
 | 2027-01-01 | logistics | [倉庫物流における相互作用する安全リスクのシステムレベル分析：関係構造と確率的依存性](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-system-level-analysis-of-interacting-saf) |
 | 2027-01-01 | logistics | [知的物流パークにおける多エネルギー相補システムの二段階最適化：電気・水素物流車両の柔軟なスケジューリングの考慮](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-bi-level-optimization-of-multi-energy-co) |
