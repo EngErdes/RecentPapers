@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | logistics | [インコタームズを通じた国際物流の統治：契約の整合性、デジタル能力、および企業業績](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-governing-international-logistics-throug) |
 | 2027-01-01 | logistics | [ブラジル・アマゾンにおける大豆物流：持続可能な開発のためのトリプルボトムラインに基づく包括的枠組み](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-soybean-logistics-in-the-brazilian-amazo) |
 | 2027-01-01 | logistics | [占領下の物流を切り拓く：パレスチナにおける事業継続のための適応戦略](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-navigating-logistics-under-occupation-ad) |
 | 2027-01-01 | logistics | [データ駆動型の建設発生土直接マッチングによる輸送排出量と物流コストの削減：韓国における国家規模の評価（2007–2023）](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-data-driven-direct-matching-of-excavated) |
