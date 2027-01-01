@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | graph rag | [大規模な産業用セマンティック・アーティファクトの照会とインスタンス化のための、新しいグラフベースの検索拡張生成（RAG）アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-a-new-graph-based-retrieval-augmented-ge) |
 | 2027-01-01 | graph rag | [AcademiaEyes: 知識グラフ強化型RAGを用いた多角的文献探索のためのインタラクティブ・ビジュアルアナリティクス](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-academiaeyes-interactive-visual-analytic) |
 | 2027-01-01 | generalized assignment ... | [適応的エンコーディングとリスク考慮型割り当てによる資源効率的な分散量子計算](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-resource-efficient-distributed-quantum-c) |
 | 2027-01-01 | sparse coding | [極めて少ない投影データからの非軸対称物体の密度再構成](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-density-reconstruction-of-non-axisymmetr) |
