@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | graph rag | [SAIF: エージェント型IoTシステム保護のためのセキュアAIフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-saif-a-secure-ai-framework-for-protectin) |
 | 2027-01-01 | graph rag | [診療科を横断するSGLT2阻害薬適正使用のためのECAグラフ：知識表現と臨床意思決定支援](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-an-entity-criterion-action-graph-for-cro) |
 | 2027-01-01 | graph rag | [TimingAttack：動的なグラフベースのエージェントメモリに対する修復耐性のある標的型ポイズニング攻撃](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-timingattack-repair-resilient-targeted-p) |
 | 2027-01-01 | graph rag | [自律型AIエージェントにおける科学的コーパスからの目標駆動型知識獲得のための認識論的因果グラフ](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-epistemic-causal-graphs-for-goal-driven) |
