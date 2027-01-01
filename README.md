@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | graph rag | [FlowBD-R1: レドックス・フロー電池研究のためのオントロジー誘導型エビデンス検索](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-flowbd-r1-ontology-guided-evidence-retri) |
 | 2027-01-01 | graph rag | [SAIF: エージェント型IoTシステム保護のためのセキュアAIフレームワーク](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-saif-a-secure-ai-framework-for-protectin) |
 | 2027-01-01 | graph rag | [診療科を横断するSGLT2阻害薬適正使用のためのECAグラフ：知識表現と臨床意思決定支援](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-an-entity-criterion-action-graph-for-cro) |
 | 2027-01-01 | graph rag | [TimingAttack：動的なグラフベースのエージェントメモリに対する修復耐性のある標的型ポイズニング攻撃](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-timingattack-repair-resilient-targeted-p) |
