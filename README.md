@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | logistics | [データ駆動型の建設発生土直接マッチングによる輸送排出量と物流コストの削減：韓国における国家規模の評価（2007–2023）](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-data-driven-direct-matching-of-excavated) |
 | 2027-01-01 | logistics | [プラットフォーム物流の実現とESG情報の信頼性：サプライチェーン・レジリエンスの視点](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-platform-logistics-enablement-and-esg-in) |
 | 2027-01-01 | logistics | [都市固形廃棄物の有機成分からのメタン：前処理、変換経路、物流に関する技術・環境統合レビュー](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-methane-from-the-organic-fraction-of-mun) |
 | 2027-01-01 | logistics | [倉庫物流における相互作用する安全リスクのシステムレベル分析：関係構造と確率的依存性](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-system-level-analysis-of-interacting-saf) |
