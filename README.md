@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-01 | graph rag | [再帰的潜在ディリクレ配分法：GraphRAGのための知識グラフ構築における新たなアプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-recursive-latent-dirichlet-allocation-a) |
 | 2027-01-01 | graph rag | [SoK：RAGから世界モデル、そして信頼できるLLMシステムのためのブロックチェーン活用型分散型エージェントAIへ](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-sok-rag-to-world-models-and-blockchain-e) |
 | 2027-01-01 | graph rag | [大規模な産業用セマンティック・アーティファクトの照会とインスタンス化のための、新しいグラフベースの検索拡張生成（RAG）アプローチ](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-a-new-graph-based-retrieval-augmented-ge) |
 | 2027-01-01 | graph rag | [AcademiaEyes: 知識グラフ強化型RAGを用いた多角的文献探索のためのインタラクティブ・ビジュアルアナリティクス](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-academiaeyes-interactive-visual-analytic) |
