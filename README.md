@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-02 | optimization | [船舶の航路最適化における強化学習の運用的必要性の評価](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-assessing-the-operational-necessity-of-r) |
 | 2027-01-02 | optimization | [最適性よりまず実行可能性を：エンドツーエンドLLM組合せ最適化のための実行可能性整合方策最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-feasibility-before-optimality-feasibilit) |
 | 2027-01-02 | optimization | [ナノ粒子の従来型およびグリーン合成：手法、課題、および機械学習による最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-conventional-and-green-synthesis-of-nano) |
 | 2027-01-02 | optimization | [地域熱供給システムにおけるモデル構築、ネットワーク最適化、およびインテリジェント予測技術の進展：オーバービュー](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-progress-in-model-construction-network-o) |
