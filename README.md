@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-02 | kalman filter | [低コストなECGおよびEMG計測のためのカスケード型デジタルフィルタと固定ゲイン・カルマン推定：アブレーション研究を含む複数被験者実験](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-cascaded-digital-filtering-and-fixed-gai) |
 | 2027-01-02 | kalman filter | [多ソースデータ融合と適応型インクリメンタル無香料カルマンフィルタに基づく転がり軸受の余寿命予測](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-remaining-useful-life-prediction-of-roll) |
 | 2027-01-02 | kalman filter | [マイクロコントローラ上でのリアルタイムGPS・慣性軌道推定のための積分最小二乗基準を用いた再帰フィルタ](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-recursive-filter-with-the-integral-least) |
 | 2027-01-02 | kalman filter | [連続時間不確かさシステムに対するミニマックス法に基づくH∞ロバスト・カルマンフィルタ](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-a-minimax-based-h-robustified-kalman-fil) |
