@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-02 | kalman filter | [生物付着によるドリフト防止に向けたカルマンフィルタに基づく海洋水質センサデータのリアルタイム校正](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-kalman-filter-based-real-time-calibratio) |
 | 2027-01-02 | kalman filter | [カルマンフィルタを用いた動力用電池のパラメータ同定と状態推定](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-kalman-filter-based-parameter-identifica) |
 | 2027-01-02 | kalman filter | [適応ワッサーシュタイン曖昧性下での分布ロバスト・カルマンフィルタ](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-distributionally-robust-kalman-filter-un) |
 | 2027-01-02 | kalman filter | [動的な相変化伝熱における相界面のリアルタイム追跡に向けた二重補正カルマンフィルタ](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-dual-corrected-kalman-filter-for-real-ti) |
