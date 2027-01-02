@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-02 | optimization | [HAREES: オンデバイス推論モデルのためのハーネス最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-harees-harness-optimization-for-on-devic) |
 | 2027-01-02 | optimization | [農村振興の文脈における農村起業とイノベーションモデルの探索および最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-an-exploration-and-optimization-of-rural) |
 | 2027-01-02 | optimization | [建設計画の最適化と持続可能性における人間的・行動的影響：サウジアラビアからの探索的証拠](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-human-and-behavioral-influences-on-optim) |
 | 2027-01-02 | optimization | [固体リチウム電池用硫化物-ポリマー複合電解質：製造戦略、界面最適化、および工業化の展望](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-sulfide-polymer-composite-electrolytes-f) |
