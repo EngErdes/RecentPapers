@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-02 | logistics | [ブラジルの貨物鉄道におけるインフラと技術の不一致から整合へ：投資の勢いとグリーン・サステナブル物流への道筋](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-from-infrastructure-technology-mismatch) |
 | 2027-01-02 | logistics | [接続性だけでは不十分：地理、積み替え、そして世界的な海運混乱下における国家物流パフォーマンスの強靭性](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-connectivity-is-not-enough-geography-tra) |
 | 2027-01-01 | logistics | [インコタームズを通じた国際物流の統治：契約の整合性、デジタル能力、および企業業績](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-governing-international-logistics-throug) |
 | 2027-01-01 | logistics | [ブラジル・アマゾンにおける大豆物流：持続可能な開発のためのトリプルボトムラインに基づく包括的枠組み](https://github.com/EngErdes/RecentPapers/tree/paper/20270101-soybean-logistics-in-the-brazilian-amazo) |
