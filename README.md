@@ -12,6 +12,7 @@ https://grizzled-seahorse-a2c.notion.site/1c0a03616fa08055a874cdb41d5617eb?v=1c0
 
 | 日付 | キーワード | 論文タイトル |
 |---|---|---|
+| 2027-01-02 | optimization | [ナノ粒子の従来型およびグリーン合成：手法、課題、および機械学習による最適化](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-conventional-and-green-synthesis-of-nano) |
 | 2027-01-02 | optimization | [地域熱供給システムにおけるモデル構築、ネットワーク最適化、およびインテリジェント予測技術の進展：オーバービュー](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-progress-in-model-construction-network-o) |
 | 2027-01-02 | logistics | [ブラジルの貨物鉄道におけるインフラと技術の不一致から整合へ：投資の勢いとグリーン・サステナブル物流への道筋](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-from-infrastructure-technology-mismatch) |
 | 2027-01-02 | logistics | [接続性だけでは不十分：地理、積み替え、そして世界的な海運混乱下における国家物流パフォーマンスの強靭性](https://github.com/EngErdes/RecentPapers/tree/paper/20270102-connectivity-is-not-enough-geography-tra) |
